@@ -1,0 +1,204 @@
+{
+  "doc_type": "invoice",
+  "result": {
+    "adjustment": 0,
+    "bill_discount": "0.00",
+    "buyer": {
+      "address": "Building 2 ( Wh 2), Plot no. 12/P2 (IT Sector), Hitech, Defence and Aerospace Park, Devanahalli, Bengaluru, Karnataka, 562149, India",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "billing_address": "Building 2 ( Wh 2), Plot no. 12/P2 (IT Sector), Hitech, Defence and Aerospace Park, Devanahalli, Bengaluru, Karnataka, 562149, India",
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "India",
+      "gst": "29AAICE5520C2ZU",
+      "name": "ESCA Consumer Health Private Limited",
+      "pan": null,
+      "pincode": "562149",
+      "shipping_address": "Building 2 ( Wh 2), Plot no. 12/P2 (IT Sector), Hitech, Defence and Aerospace Park, Devanahalli, Bengaluru, Karnataka, 562149, India",
+      "state": "Karnataka"
+    },
+    "date_time": "30/04/2026",
+    "invoice_date": "30/04/2026",
+    "invoice_id": "KA-2627-6557",
+    "invoice_number": "KA-2627-6557",
+    "invoice_value": 39094.87,
+    "line_items": [
+      {
+        "cgst_tax": {
+          "tax_amount": 9.54,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Storage Fee",
+        "hsn": "996729",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 106.02,
+        "qty": null,
+        "sgst_tax": {
+          "tax_amount": 9.54,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "1",
+        "total_amount": 125.1,
+        "unit_price": null,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 1936.9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FBA Weight Handling Shipping Fee",
+        "hsn": "996812",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 21521,
+        "qty": null,
+        "sgst_tax": {
+          "tax_amount": 1936.9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "2",
+        "total_amount": 25394.8,
+        "unit_price": null,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 55.12,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Inbound Transportation Fee",
+        "hsn": "996812",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 612.47,
+        "qty": null,
+        "sgst_tax": {
+          "tax_amount": 55.12,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "3",
+        "total_amount": 722.71,
+        "unit_price": null,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 21.14,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Shipping Chargeback Fee",
+        "hsn": "996812",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 234.72,
+        "qty": null,
+        "sgst_tax": {
+          "tax_amount": 21.14,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "4",
+        "total_amount": 277,
+        "unit_price": null,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 177.3,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Parcel Packing and Gift Wrapping",
+        "hsn": "998541",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 1970,
+        "qty": null,
+        "sgst_tax": {
+          "tax_amount": 177.3,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "5",
+        "total_amount": 2324.6,
+        "unit_price": null,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 781.83,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FBA Pick and Pack Fee",
+        "hsn": "998599",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 8687,
+        "qty": null,
+        "sgst_tax": {
+          "tax_amount": 781.83,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "6",
+        "total_amount": 10250.67,
+        "unit_price": null,
+        "utsgst_tax": null
+      }
+    ],
+    "metadata": {
+      "classification_confidence": 0.95,
+      "doc_type": "invoice",
+      "page_count": 8,
+      "source_filename": "tmp__ca2xvi.pdf"
+    },
+    "mode_of_payment": null,
+    "order_date": null,
+    "order_number": null,
+    "place_of_delivery": null,
+    "place_of_supply": "Karnataka",
+    "purchase_order": {
+      "delivery_date": null,
+      "purchaseorder_number": null
+    },
+    "seller": {
+      "address": "Sattva Horizon, Survey No 6/1 and 7/1, Vinayak Nagar, Kattigenahalli, Venkataala Village, Yelahanka Hobli, Bengaluru, Karnataka – 560064, India",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "contact_details": {
+        "email": "customer-service@amazon.in",
+        "phone": "+91 89 33420300"
+      },
+      "country": "India",
+      "gst": "29AAICA3918J1ZE",
+      "name": "Amazon Seller Services Private Limited",
+      "pan": "AAICA3918J",
+      "pincode": "560064",
+      "state": "Karnataka"
+    },
+    "transaction_id": "KA-2627-6557"
+  }
+}

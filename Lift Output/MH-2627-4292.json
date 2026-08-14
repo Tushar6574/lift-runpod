@@ -1,0 +1,204 @@
+{
+  "doc_type": "invoice",
+  "result": {
+    "adjustment": 0,
+    "bill_discount": "0.00",
+    "buyer": {
+      "address": "Building No. 5, BGR Warehousing Complex, Near Shiv Sagar Hotel, Village Vahuli, Bhiwandi, Thane, BHIWANDI, MAHARASHTRA, 421302, India",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "billing_address": "Building No. 5, BGR Warehousing Complex, Near Shiv Sagar Hotel, Village Vahuli, Bhiwandi, Thane, BHIWANDI, MAHARASHTRA, 421302, India",
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "India",
+      "gst": "27AAICE5520C1ZZ",
+      "name": "ESCA Consumer Health Private Limited",
+      "pan": null,
+      "pincode": "421302",
+      "shipping_address": "Building No. 5, BGR Warehousing Complex, Near Shiv Sagar Hotel, Village Vahuli, Bhiwandi, Thane, BHIWANDI, MAHARASHTRA, 421302, India",
+      "state": "MAHARASHTRA"
+    },
+    "date_time": "30/04/2026",
+    "invoice_date": "30/04/2026",
+    "invoice_id": "MH-2627-4292",
+    "invoice_number": "MH-2627-4292",
+    "invoice_value": 28751.84,
+    "line_items": [
+      {
+        "cgst_tax": {
+          "tax_amount": 10.67,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Storage Fee",
+        "hsn": "996729",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 118.52,
+        "qty": null,
+        "sgst_tax": {
+          "tax_amount": 10.67,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "1",
+        "total_amount": 139.86,
+        "unit_price": null,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 1369.8,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FBA Weight Handling Shipping Fee",
+        "hsn": "996812",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 15220,
+        "qty": null,
+        "sgst_tax": {
+          "tax_amount": 1369.8,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "2",
+        "total_amount": 17959.6,
+        "unit_price": null,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 80.79,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Inbound Transportation Fee",
+        "hsn": "996812",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 897.6,
+        "qty": null,
+        "sgst_tax": {
+          "tax_amount": 80.79,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "3",
+        "total_amount": 1059.18,
+        "unit_price": null,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 33.11,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Shipping Chargeback Fee",
+        "hsn": "996812",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 367.78,
+        "qty": null,
+        "sgst_tax": {
+          "tax_amount": 33.11,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "4",
+        "total_amount": 434,
+        "unit_price": null,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 123.32,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Parcel Packing and Gift Wrapping",
+        "hsn": "998541",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 1370,
+        "qty": null,
+        "sgst_tax": {
+          "tax_amount": 123.32,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "5",
+        "total_amount": 1616.64,
+        "unit_price": null,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 575.28,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FBA Pick and Pack Fee",
+        "hsn": "998599",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 6392,
+        "qty": null,
+        "sgst_tax": {
+          "tax_amount": 575.28,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "6",
+        "total_amount": 7542.56,
+        "unit_price": null,
+        "utsgst_tax": null
+      }
+    ],
+    "metadata": {
+      "classification_confidence": 0.95,
+      "doc_type": "invoice",
+      "page_count": 8,
+      "source_filename": "tmpa1xhen99.pdf"
+    },
+    "mode_of_payment": null,
+    "order_date": null,
+    "order_number": null,
+    "place_of_delivery": null,
+    "place_of_supply": "MAHARASHTRA",
+    "purchase_order": {
+      "delivery_date": null,
+      "purchaseorder_number": null
+    },
+    "seller": {
+      "address": "Building H in Prathmesh Complex in Village Saravalli, Opp Hotel Vatika, Kalyan-Bhiwandi Junction, Taluka Bhiwandi, Registration District and Sub-District of Thane, Maharashtra – 421302, IN",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "contact_details": {
+        "email": "customer-service@amazon.in",
+        "phone": "+91 89 33420300"
+      },
+      "country": "IN",
+      "gst": "27AAICA3918J1ZI",
+      "name": "Amazon Seller Services Private Limited",
+      "pan": "AAICA3918J",
+      "pincode": "421302",
+      "state": "Maharashtra"
+    },
+    "transaction_id": "MH-2627-4292"
+  }
+}

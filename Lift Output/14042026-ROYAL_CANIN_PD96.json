@@ -1,0 +1,402 @@
+{
+  "doc_type": "invoice",
+  "result": {
+    "adjustment": 0,
+    "bill_discount": "0.00",
+    "buyer": {
+      "address": "S.NO. 68, SY NO.374/1, NRI LAYOUT, KALKERE MAIN ROAD, RAM MURTHY NAGAR, BENGALURU",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "billing_address": "S.NO. 68, SY NO.374/1, NRI LAYOUT, KALKERE MAIN ROAD, RAM MURTHY NAGAR, BENGALURU",
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "INDIA",
+      "gst": "29AAACCL9011F1ZM",
+      "name": "LASKA PETCARE SERVICES PRIVATE LIMITED",
+      "pan": null,
+      "pincode": "560016",
+      "shipping_address": "S.NO. 68, SY NO.374/1, NRI LAYOUT, KALKERE MAIN ROAD, RAM MURTHY NAGAR, BENGALURU",
+      "state": "Karnataka"
+    },
+    "date_time": "04/04/2026",
+    "invoice_date": "04/04/2026",
+    "invoice_id": "SIPBE20262307",
+    "invoice_number": "SIPBE20262307",
+    "invoice_value": 145666.37,
+    "line_items": [
+      {
+        "cgst_tax": {
+          "tax_amount": 296.54,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "KITTEN-36 0.4 KG MRP480",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 3294.92,
+        "qty": 10,
+        "sgst_tax": {
+          "tax_amount": 296.54,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "1",
+        "total_amount": 3888,
+        "unit_price": 329.49,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 1970.77,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "LABRADOR ADULT 3KG MRP3190",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 21897.46,
+        "qty": 10,
+        "sgst_tax": {
+          "tax_amount": 1970.77,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "2",
+        "total_amount": 25839,
+        "unit_price": 2189.75,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 3879.76,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "MAXI ADULT 10KG MRP7850",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 43108.46,
+        "qty": 8,
+        "sgst_tax": {
+          "tax_amount": 3879.76,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "3",
+        "total_amount": 50867.98,
+        "unit_price": 5388.56,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 423.81,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "MINI PUPPY 800G MRP980",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 4708.99,
+        "qty": 7,
+        "sgst_tax": {
+          "tax_amount": 423.81,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "4",
+        "total_amount": 5556.61,
+        "unit_price": 672.71,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 782.13,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FHN FIT32 2KG MRP2110",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 8690.36,
+        "qty": 6,
+        "sgst_tax": {
+          "tax_amount": 782.13,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "5",
+        "total_amount": 10254.62,
+        "unit_price": 1448.39,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 1091.96,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "MAXI PUPPY 3.5+0.5 KG MRP 3535",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 12132.83,
+        "qty": 5,
+        "sgst_tax": {
+          "tax_amount": 1091.96,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "6",
+        "total_amount": 14316.73,
+        "unit_price": 2426.57,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 911.25,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "PERSIAN KITTEN 2 KG MRP2950",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 10125,
+        "qty": 5,
+        "sgst_tax": {
+          "tax_amount": 911.25,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "7",
+        "total_amount": 11947.5,
+        "unit_price": 2025,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 294.69,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "STERILISED 7+ 1.5K MRP1590",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 3274.33,
+        "qty": 3,
+        "sgst_tax": {
+          "tax_amount": 294.69,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "8",
+        "total_amount": 3863.71,
+        "unit_price": 1091.44,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 210.05,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "MAXI PUPPY 10X140G MRP1700",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 2333.9,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 210.05,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "9",
+        "total_amount": 2754,
+        "unit_price": 1166.95,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 521.42,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "MAXI STARTER 4KG MRP4220",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 5793.56,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 521.42,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "10",
+        "total_amount": 6836.4,
+        "unit_price": 2896.78,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 289.13,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "KITTEN 36 2 KG MRP2340",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 3212.54,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 289.13,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "11",
+        "total_amount": 3790.8,
+        "unit_price": 1606.27,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 79.08,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FBN PERSIAN 400G MRP640",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 878.64,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 79.08,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "12",
+        "total_amount": 1036.8,
+        "unit_price": 439.32,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 144.57,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "MINI STARTER 1KG MRP1170",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 1606.28,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 144.57,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "13",
+        "total_amount": 1895.42,
+        "unit_price": 803.14,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 76.61,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FBN KITTEN PERSIAN 400G MRP620",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 851.18,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 76.61,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "14",
+        "total_amount": 1004.4,
+        "unit_price": 425.59,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 138.39,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "MAXI STARTER 1KG MRP1120",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 1537.62,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 138.39,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "15",
+        "total_amount": 1814.4,
+        "unit_price": 788.81,
+        "utsgst_tax": null
+      }
+    ],
+    "metadata": {
+      "classification_confidence": 0.3,
+      "doc_type": "invoice",
+      "page_count": 4,
+      "source_filename": "tmpp4orpxox.pdf"
+    },
+    "mode_of_payment": "CHEQUE",
+    "order_date": "02/05/2026",
+    "order_number": "SO2616423",
+    "place_of_delivery": "Karnataka",
+    "place_of_supply": "Karnataka-29",
+    "purchase_order": {
+      "delivery_date": "02/05/2026",
+      "purchaseorder_number": "SO2616423"
+    },
+    "seller": {
+      "address": "C/o-Allcargo Supply Chain Pvt.Ltd. Survey No 7/2, Gangadharana Palya, Nelamangala",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "contact_details": {
+        "email": null,
+        "phone": "7400064034"
+      },
+      "country": "INDIA",
+      "gst": "29AADCR4417J1Z6",
+      "name": "ROYAL CANIN INDIA PVT LTD",
+      "pan": "AADCR4417J",
+      "pincode": "562123",
+      "state": "Karnataka"
+    },
+    "transaction_id": "SIPBE20262307"
+  }
+}

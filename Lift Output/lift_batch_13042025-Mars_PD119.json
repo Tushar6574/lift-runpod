@@ -1,0 +1,8 @@
+{
+  "delayTime": 162974,
+  "error": "'NoneType' object has no attribute 'get'",
+  "executionTime": 190729,
+  "id": "1a62bc11-a498-4feb-af2d-87dec2c38c84-e2",
+  "status": "FAILED",
+  "workerId": "5rc5veyy0e89st"
+}

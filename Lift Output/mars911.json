@@ -1,0 +1,116 @@
+{
+  "doc_type": "invoice",
+  "result": {
+    "adjustment": 0.2,
+    "bill_discount": "0.00",
+    "buyer": {
+      "address": "S.No.68, SyNo.374/1, NRI Layout, Kalkere Main Road Ram Murthy Nagar Bangalore 560016 Karnataka, India",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "billing_address": "S.No.68, SyNo.374/1, NRI Layout, Kalkere Main Road Ram Murthy Nagar Bangalore 560016 Karnataka, India",
+      "contact_details": {
+        "email": null,
+        "phone": "9606030531"
+      },
+      "country": "India",
+      "gst": "29AACCL9011F1ZM",
+      "name": "Laska Petcare Services Pvt Ltd",
+      "pan": null,
+      "pincode": "560016",
+      "shipping_address": "S.No.68, SyNo.374/1, NRI Layout, Kalkere Main Road Ram Murthy Nagar Bangalore 560016 Karnataka, India",
+      "state": "Karnataka"
+    },
+    "date_time": "06/04/2026",
+    "invoice_date": "06/04/2026",
+    "invoice_id": "9121140133",
+    "invoice_number": "9121140133",
+    "invoice_value": 68458,
+    "line_items": [
+      {
+        "cgst_tax": {
+          "tax_amount": 4059.35,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "SHEBA TnPumk&Car 2x14x70g MRP80",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 45103.86,
+        "qty": 33,
+        "sgst_tax": {
+          "tax_amount": 4059.35,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "20",
+        "total_amount": 53222.56,
+        "unit_price": 1366.78,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 1162.01,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "SHB MELTY Sasami Selection 240g*20MRP529",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 12911.22,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 1162.01,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "280",
+        "total_amount": 15235.24,
+        "unit_price": 6455.61,
+        "utsgst_tax": null
+      }
+    ],
+    "metadata": {
+      "classification_confidence": 0.3,
+      "doc_type": "invoice",
+      "page_count": 1,
+      "source_filename": "tmp_w_30a8_.pdf"
+    },
+    "mode_of_payment": null,
+    "order_date": "01/04/2026",
+    "order_number": "Laska310326",
+    "place_of_delivery": "Karnataka",
+    "place_of_supply": "Karnataka",
+    "purchase_order": {
+      "delivery_date": "01/04/2026",
+      "purchaseorder_number": "Laska310326"
+    },
+    "seller": {
+      "address": "C/O. TCI Cold Chain Solutions Ltd Sy No. 30/3,4,5,6 kalukunte Agrahara village Anugoundan halli,HOBLI, Hoskote Taluk Bangalore 560067 Karnataka India",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "India",
+      "gst": "29AAACE6794JZ21",
+      "name": "Mars International India Pvt. Ltd.",
+      "pan": null,
+      "pincode": "560067",
+      "state": "Karnataka"
+    },
+    "transaction_id": "9121140133"
+  }
+}

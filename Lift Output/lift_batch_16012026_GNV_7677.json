@@ -1,0 +1,93 @@
+{
+  "delayTime": 104,
+  "executionTime": 35776,
+  "id": "03321b1b-70c5-4cec-92e9-7b6a970abb70-e1",
+  "output": {
+    "layout_blocks": [
+      {
+        "fields": {
+          "seller_address": "C-201 Ground Floor Sector 63 Noida Uttar Pradesh 201301 India",
+          "seller_gstin": "09AAFCG3865K1Z5",
+          "seller_name": "GNV COMMODITIES PRIVATE LIMITED"
+        },
+        "label": "seller_details",
+        "type": "header"
+      },
+      {
+        "fields": {
+          "buyer_address": "Ground Floor, NO 30/4, pride Quadra above Viva Showroom Hebbal Hebbal Kempapura Bengaluru 560024 Karnataka India",
+          "buyer_gstin": "29AAACCL9011F1ZM",
+          "buyer_name": "LASKA PETCARE SERVICES PRIVATE LIMITED",
+          "buyer_state_code": "29"
+        },
+        "label": "buyer_details",
+        "type": "header"
+      },
+      {
+        "fields": {},
+        "label": "line_items",
+        "rows": [
+          {
+            "description": "Acana Sport & Agility_Large_11.4 Kg",
+            "discount": 23,
+            "hsn_code": "23091000",
+            "quantity": 1,
+            "rate": 10999,
+            "sr_no": 1,
+            "taxable_value": 7177.31,
+            "unit": "Nos."
+          }
+        ],
+        "type": "table"
+      },
+      {
+        "fields": {
+          "cgst": null,
+          "igst": [
+            {
+              "amount": 1291.92,
+              "rate": 18
+            }
+          ],
+          "sgst": null,
+          "total_taxable_value": 7177.31
+        },
+        "label": "tax_summary",
+        "type": "footer"
+      },
+      {
+        "fields": {
+          "grand_total": 8469,
+          "round_off": -0.23,
+          "total_before_tax": 7177.31,
+          "total_tax_amount": 1291.92
+        },
+        "label": "totals",
+        "type": "footer"
+      },
+      {
+        "fields": {
+          "account_number": "50200058621765",
+          "bank_name": "HDFC Bank",
+          "branch": null,
+          "ifsc_code": "HDFC0000728"
+        },
+        "label": "bank_details",
+        "type": "footer"
+      }
+    ],
+    "metadata": {
+      "filename": "tmpyi05hf65.pdf",
+      "page_count": 1
+    },
+    "pipeline": "lift-vllm-v1",
+    "top_level_fields": {
+      "amount_in_words": "Indian Rupee Eight Thousand Four Hundred Sixty-Nine Only",
+      "invoice_date": "07/01/2026",
+      "invoice_number": "N25263584",
+      "place_of_supply": "Karnataka (29)"
+    }
+  },
+  "status": "COMPLETED",
+  "workerId": "5rc5veyy0e89st"
+}

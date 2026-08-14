@@ -1,0 +1,139 @@
+{
+  "doc_type": "credit_note",
+  "result": {
+    "adjustment": 0,
+    "buyer": {
+      "address": "BLR FC16 Delhivery.com, Survey No. 221, Village Kolathur,, Hobli Kasaba, Taluka Hoskote, Bengaluru, HOSKOTE, KARNATAKA, 562114, IN",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "billing_address": "BLR FC16 Delhivery.com, Survey No. 221, Village Kolathur,, Hobli Kasaba, Taluka Hoskote, Bengaluru, HOSKOTE, KARNATAKA, 562114, IN",
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "IN",
+      "gst": "29AAICE5520C2ZU",
+      "name": "ESCA Consumer Health Private Limited",
+      "pan": null,
+      "pincode": "562114",
+      "shipping_address": "BLR FC16 Delhivery.com, Survey No. 221, Village Kolathur,, Hobli Kasaba, Taluka Hoskote, Bengaluru, HOSKOTE, KARNATAKA, 562114, IN",
+      "state": "KARNATAKA"
+    },
+    "credit_note_date": "30/04/2026",
+    "credit_note_number": "KA-C-27-124630",
+    "credit_note_value": 3124.64,
+    "date_time": "30/04/2026",
+    "invoice_number": null,
+    "is_rcm": false,
+    "line_items": [
+      {
+        "cgst_tax": {
+          "tax_amount": 7.65,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "EasyShip Weight Handling Fee",
+        "hsn": "996812",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 85,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": 7.65,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "1",
+        "total_amount": 100.3,
+        "unit_price": 85,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 24.75,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "EasyShip Weight Handling Fee",
+        "hsn": "996812",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 275,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": 24.75,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "2",
+        "total_amount": 324.5,
+        "unit_price": 275,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 205.92,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "EasyShip Weight Handling Fee",
+        "hsn": "996812",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 2288,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": 205.92,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "3",
+        "total_amount": 2700.84,
+        "unit_price": 2288,
+        "utsgst_tax": null
+      }
+    ],
+    "metadata": {
+      "classification_confidence": 0.95,
+      "doc_type": "credit_note",
+      "page_count": 5,
+      "source_filename": "tmpjtpyzvvu.pdf"
+    },
+    "mode_of_payment": null,
+    "order_date": null,
+    "order_number": null,
+    "place_of_delivery": null,
+    "place_of_supply": "KARNATAKA",
+    "purchase_order": {
+      "delivery_date": null,
+      "purchaseorder_number": null
+    },
+    "rcm_description": null,
+    "seller": {
+      "address": "Sattva Horizon, Survey No 6/1 and 7/1, Vinayak Nagar, Kattigenahalli, Venkataala Village, Yelahanka Hobli, Bengaluru, Karnataka – 560064, India",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "contact_details": {
+        "email": "customer-service@amazon.in",
+        "phone": "+91 89 33420300"
+      },
+      "country": "India",
+      "gst": "29AAICA3918J1ZE",
+      "name": "Amazon Seller Services Private Limited",
+      "pan": "AAICA3918J",
+      "pincode": "560064",
+      "state": "Karnataka"
+    },
+    "transaction_id": "KA-C-27-124630"
+  }
+}

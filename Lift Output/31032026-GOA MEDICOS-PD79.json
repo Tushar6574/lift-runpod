@@ -1,0 +1,842 @@
+{
+  "doc_type": "invoice",
+  "result": {
+    "adjustment": 0.03,
+    "bill_discount": "0.00",
+    "buyer": {
+      "address": "S.No.68, Sy.No.374/1, NR1 Layout, Kallare Main Road, Ram Murthy Nagar, Bengaluru 560016 Karnataka India",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "billing_address": "GROUND FLOOR, KRISHNA CHAMBERS MURGESHPALYA 5TH MAIN KOKENAGRAHARA BANGALORE 560016 Karnataka India",
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "India",
+      "gst": "29AACCL9011F1ZM",
+      "name": "LASKA PETCARE SERVICES PVT LTD",
+      "pan": null,
+      "pincode": "560016",
+      "shipping_address": "S.No.68, Sy.No.374/1, NR1 Layout, Kallare Main Road, Ram Murthy Nagar, Bengaluru 560016 Karnataka India",
+      "state": "Karnataka"
+    },
+    "date_time": "28/03/2026",
+    "invoice_date": "28/03/2026",
+    "invoice_id": "BG2526IN/5103531",
+    "invoice_number": "BG2526IN/5103531",
+    "invoice_value": 321394,
+    "line_items": [
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276032119-MATTISSE NEUTERED SALMON 1.5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 4728.8,
+        "qty": 5,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "1",
+        "total_amount": null,
+        "unit_price": 945.76,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8505014102857-VET LIFE CAT GASTROINTESTINAL WET FOOD 85GMS X 12PCS",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 20428.56,
+        "qty": 12,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "2",
+        "total_amount": null,
+        "unit_price": 1749.97,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276035353-NBD PUMPKIN DOG CP ADULT MINI 2.5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 5271.84,
+        "qty": 6,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "3",
+        "total_amount": null,
+        "unit_price": 878.64,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8506014102703-MATTISSE CAT MOUSSE CHICKEN 12 X 85 GMS",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 3886.74,
+        "qty": 13,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "4",
+        "total_amount": null,
+        "unit_price": 258.98,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276036096-MATTISSE CHICKEN & RICE 400 GM",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 10214.28,
+        "qty": 6,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "5",
+        "total_amount": null,
+        "unit_price": 1702.38,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276033320-NBD PUMPKIN DOG CP ADULT MED/MAXI 2.5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 1812.18,
+        "qty": 6,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "6",
+        "total_amount": null,
+        "unit_price": 302.03,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276016133-MATTISSE KITTEN 400 GM",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 1244.76,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "7",
+        "total_amount": null,
+        "unit_price": 622.38,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276033192-NBD PUMPKIN DOG CP ADULT MINI 800 GM",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 4741.02,
+        "qty": 3,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "8",
+        "total_amount": null,
+        "unit_price": 1580.34,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276021984-NBD ANC GRAIN DOG CP ADULT MINI 2.5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 5271.84,
+        "qty": 6,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "9",
+        "total_amount": null,
+        "unit_price": 878.64,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8506014102765-MATTISSE CAT MOUSSE LAMB 12 X 85 GMS",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 10214.28,
+        "qty": 6,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "10",
+        "total_amount": null,
+        "unit_price": 1702.38,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276036794-NBD OCEAN CAT HERRING & ORANGE 1.5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 2898.3,
+        "qty": 3,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "11",
+        "total_amount": null,
+        "unit_price": 579.66,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276036698-NBD OCEAN CAT HERRING & ORANGE 300 GM",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 5473.23,
+        "qty": 3,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "12",
+        "total_amount": null,
+        "unit_price": 1824.41,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276038739-NBD PUMPKIN DOG CP PUPPY MED/MAXI 2.5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 1757.28,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "13",
+        "total_amount": null,
+        "unit_price": 878.64,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8506014102741-MATTISSE CAT MOUSSE SARDINE 12 X 80 GMS",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 11349.12,
+        "qty": 12,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "14",
+        "total_amount": null,
+        "unit_price": 945.76,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276032096-MATTISSE SALMON & TUNA 1.5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 5033.91,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "15",
+        "total_amount": null,
+        "unit_price": 1677.97,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276025340-VET LIFE CAT GASTROINTESTINAL 2 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 3404.76,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "16",
+        "total_amount": null,
+        "unit_price": 1702.38,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276030467-NBD PRIME CAT CP NEUTERED ADULT 1.5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 16962.72,
+        "qty": 4,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "17",
+        "total_amount": null,
+        "unit_price": 4240.68,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276022683-NBD PRIME CAT CP ADULT 5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 5747.82,
+        "qty": 6,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "18",
+        "total_amount": null,
+        "unit_price": 957.97,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276032065-MATTISSE KITTEN 1.5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 4484.7,
+        "qty": 15,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "19",
+        "total_amount": null,
+        "unit_price": 298.98,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276016119-MATTISSE SALMON & TUNA 400 GM",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 1738.98,
+        "qty": 3,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "20",
+        "total_amount": null,
+        "unit_price": 579.66,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276043153-TREAT NBD QUINOA DOG FRESH BREATHE ADULT MINI 60gm",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 13619.04,
+        "qty": 8,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "21",
+        "total_amount": null,
+        "unit_price": 1702.38,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276033284-NBD PRIME CAT CP KITTEN 1.5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 25444.08,
+        "qty": 6,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "22",
+        "total_amount": null,
+        "unit_price": 1677.97,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276025289-VET LIFE DOG GASTROINTESTINAL 2 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 6809.52,
+        "qty": 4,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "23",
+        "total_amount": null,
+        "unit_price": 1702.38,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276032708-NBD PRIME CAT CP KITTEN 5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 5473.23,
+        "qty": 3,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "24",
+        "total_amount": null,
+        "unit_price": 1824.41,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276020208-NBD PRIME CAT LB & BB ADULT 1.5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 4741.02,
+        "qty": 3,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "25",
+        "total_amount": null,
+        "unit_price": 1580.34,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276026230-NBD ANC GRAIN DOG CP ADULT MED/MAXI 2.5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 3477.96,
+        "qty": 6,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "26",
+        "total_amount": null,
+        "unit_price": 579.66,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276011199-NBD PRIME CAT CP KITTEN 300 GM",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 4789.83,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "27",
+        "total_amount": null,
+        "unit_price": 4789.83,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276017604-MATTISSE KITTEN 10 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 14949.16,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "28",
+        "total_amount": null,
+        "unit_price": 7474.58,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276033389-NBD PUMPKIN DOG LB & BB ADULT MED/MAXI 12 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 6376.27,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "29",
+        "total_amount": null,
+        "unit_price": 6376.27,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276038135-NBD ANC GRAIN DOG CP ADULT MED/MAXI SELECTION (12+3) 15 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 3929.48,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "30",
+        "total_amount": null,
+        "unit_price": 1964.74,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276033384-NBD PUMPKIN DOG LB & BB ADULT MED/MAXI 2.5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 5033.91,
+        "qty": 3,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "31",
+        "total_amount": null,
+        "unit_price": 1677.97,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8510276015365-VET LIFE DOG HYPO FISH & POTATO 2 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 4240.68,
+        "qty": 5,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "32",
+        "total_amount": null,
+        "unit_price": 4240.68,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276036711-NBD OCEAN DOG PKN COD/FISH & OSA ADULT MED/MAXI 2.5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 11349.12,
+        "qty": 12,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "33",
+        "total_amount": null,
+        "unit_price": 945.76,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8506014102727-MATTISSE CAT MOUSSE SALMON 12 X 85 GMS",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 3514.56,
+        "qty": 4,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "34",
+        "total_amount": null,
+        "unit_price": 878.64,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "8010276021021-NBD PRIME CAT CP ADULT 1.5 KG",
+        "hsn": "2309.10.00",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 11916.66,
+        "qty": 7,
+        "sgst_tax": {
+          "tax_amount": null,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "35",
+        "total_amount": null,
+        "unit_price": 1702.38,
+        "utsgst_tax": null
+      }
+    ],
+    "metadata": {
+      "classification_confidence": 0.3,
+      "doc_type": "invoice",
+      "page_count": 3,
+      "source_filename": "tmposivnilk.pdf"
+    },
+    "mode_of_payment": "30 Days Credit",
+    "order_date": null,
+    "order_number": "5103817",
+    "place_of_delivery": "Karnataka",
+    "place_of_supply": "Karnataka",
+    "purchase_order": {
+      "delivery_date": null,
+      "purchaseorder_number": "5103817"
+    },
+    "seller": {
+      "address": "Near Lions Eye Hospital, Chandapura Road, Dommasandra Post Sarjapura Hobli, Anekal taluk Bangalore, Karnataka-562125, India",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "contact_details": {
+        "email": "orderssouth@goamedicos.com",
+        "phone": "01244265113"
+      },
+      "country": "India",
+      "gst": "29AACCG5262C1ZT",
+      "name": "Goa Medicos Pvt. Ltd.",
+      "pan": "AABCG5262C",
+      "pincode": "562125",
+      "state": "Karnataka"
+    },
+    "transaction_id": "BG2526IN/5103531"
+  }
+}

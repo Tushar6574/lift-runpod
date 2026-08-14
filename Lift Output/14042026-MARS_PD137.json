@@ -1,0 +1,688 @@
+{
+  "doc_type": "invoice",
+  "result": {
+    "adjustment": 0.28,
+    "bill_discount": "0.00",
+    "buyer": {
+      "address": "S.No.68, Sy.No.374/1, NRI Layout, Kalkere Main Road, Ram Murthy Nagar, Bangalore 560016, Karnataka, India",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "billing_address": "S.No.68, Sy.No.374/1, NRI Layout, Kalkere Main Road, Ram Murthy Nagar, Bangalore 560016, Karnataka, India",
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "India",
+      "gst": "29AACL9011F1ZM",
+      "name": "Laska Petcare Services Pvt Ltd",
+      "pan": null,
+      "pincode": "560016",
+      "shipping_address": "S.No.68, Sy.No.374/1, NRI Layout, Kalkere Main Road, Ram Murthy Nagar, Bangalore 560016, Karnataka, India",
+      "state": "Karnataka"
+    },
+    "date_time": "11/04/2026",
+    "invoice_date": "11/04/2026",
+    "invoice_id": "7816044592",
+    "invoice_number": "7816044592",
+    "invoice_value": 293802,
+    "line_items": [
+      {
+        "cgst_tax": {
+          "tax_amount": 4059.35,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "SHEBA Puppy&Car 2x1470g MRP80",
+        "hsn": "60033805",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 45103.86,
+        "qty": 33,
+        "sgst_tax": {
+          "tax_amount": 4059.35,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "20",
+        "total_amount": 53222.56,
+        "unit_price": 1366.78,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 2868.11,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "WHI Ad CK 80g x14x4 MRP50",
+        "hsn": "10404773",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 31867.89,
+        "qty": 17,
+        "sgst_tax": {
+          "tax_amount": 2868.11,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "30",
+        "total_amount": 37604.11,
+        "unit_price": 1874.58,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 1855.84,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "WHI J Tuna 80g x14x4 MRP50",
+        "hsn": "10404768",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 20620.4,
+        "qty": 11,
+        "sgst_tax": {
+          "tax_amount": 1855.84,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "40",
+        "total_amount": 24332.08,
+        "unit_price": 1874.58,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 1012.27,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "WHI J CK 61g 80g x14x4 MRP50",
+        "hsn": "10404764",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 11247.49,
+        "qty": 6,
+        "sgst_tax": {
+          "tax_amount": 1012.27,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "50",
+        "total_amount": 13272.03,
+        "unit_price": 1874.58,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 759.21,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "WHI TM SICWKS w/ in Gravy 70g x14x2 MRP50",
+        "hsn": "10287623",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 8435.62,
+        "qty": 9,
+        "sgst_tax": {
+          "tax_amount": 759.21,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "60",
+        "total_amount": 9954.04,
+        "unit_price": 937.29,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 538.17,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Sheba Maguro 2x1470g MRP70",
+        "hsn": "60018843",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 5979.68,
+        "qty": 5,
+        "sgst_tax": {
+          "tax_amount": 538.17,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "70",
+        "total_amount": 7056.02,
+        "unit_price": 1195.94,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 538.17,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Sheba Sasami 2x1470g MRP70",
+        "hsn": "60018844",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 5979.68,
+        "qty": 5,
+        "sgst_tax": {
+          "tax_amount": 538.17,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "80",
+        "total_amount": 7056.02,
+        "unit_price": 1195.94,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 538.17,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Sheba Kaiso 2x1470g MRP70",
+        "hsn": "60018845",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 5979.68,
+        "qty": 5,
+        "sgst_tax": {
+          "tax_amount": 538.17,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "90",
+        "total_amount": 7056.02,
+        "unit_price": 1195.94,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 538.17,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Sheba Katsu 2x1470g MRP70",
+        "hsn": "60018846",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 5979.68,
+        "qty": 5,
+        "sgst_tax": {
+          "tax_amount": 538.17,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "100",
+        "total_amount": 7056.02,
+        "unit_price": 1195.94,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 451.91,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Sheba Jr Maguro 2x1470g MRP70",
+        "hsn": "60010282",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 5021.2,
+        "qty": 5,
+        "sgst_tax": {
+          "tax_amount": 451.91,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "110",
+        "total_amount": 5925.02,
+        "unit_price": 1004.24,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 289.95,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "PED Ad CK w/ Cts 30x70g ETTG MRP50",
+        "hsn": "60601CHB01",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 3221.7,
+        "qty": 5,
+        "sgst_tax": {
+          "tax_amount": 289.95,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "120",
+        "total_amount": 3801.6,
+        "unit_price": 1610.85,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 115.11,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "SHB Dux Tuna 2x485g MRP110",
+        "hsn": "58282RF02",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 1278.99,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 115.11,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "130",
+        "total_amount": 1509.21,
+        "unit_price": 1338.99,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0.81,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "PED Adult CK&Vg 20x370g P-GR MRP100",
+        "hsn": "61062HYD0",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 9,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": 0.81,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "140",
+        "total_amount": 9.63,
+        "unit_price": 9,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 94.58,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "WHI POC Tuna 8g x1 MRP2180",
+        "hsn": "60661POCHD",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 1050.84,
+        "qty": 8,
+        "sgst_tax": {
+          "tax_amount": 94.58,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "150",
+        "total_amount": 1240,
+        "unit_price": 1050.84,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 269.94,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "WHI POC Chicken 3kg x4 MRP1120",
+        "hsn": "60661POCHD",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 2999.33,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": 269.94,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "200",
+        "total_amount": 3539.21,
+        "unit_price": 2999.33,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 164.75,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "TEMP Tasty Chicken 2x5x160g MRP249",
+        "hsn": "60281PCHT2",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 1830.51,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": 164.75,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "250",
+        "total_amount": 2160.01,
+        "unit_price": 1830.51,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 136.74,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "TEMP Tuna 2x5x160g MRP249",
+        "hsn": "60281PCHT2",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 1519.33,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": 136.74,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "260",
+        "total_amount": 1792.81,
+        "unit_price": 1519.33,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 59.31,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Sheba DUO 12x135g-Pack of 9 MRP 250",
+        "hsn": "534A1PCHT4",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 659,
+        "qty": 4,
+        "sgst_tax": {
+          "tax_amount": 59.31,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "270",
+        "total_amount": 777.62,
+        "unit_price": 164.75,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 216.05,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "PED Puppy CML 10kg -LBL MRP2490",
+        "hsn": "614B21HYDA1",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 2400.52,
+        "qty": 4,
+        "sgst_tax": {
+          "tax_amount": 216.05,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "280",
+        "total_amount": 2832.62,
+        "unit_price": 600.13,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 474.68,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "PED Adult Chicken Biryani 6x2-8kg MRP655",
+        "hsn": "60862HYDC",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 5274.22,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 474.68,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "290",
+        "total_amount": 6223.58,
+        "unit_price": 2637.11,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 243.43,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "WHI POC Tuna 3.0kg x4 MRP1010",
+        "hsn": "60661POCHD",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 2704.75,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": 243.43,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "300",
+        "total_amount": 3191.61,
+        "unit_price": 2704.75,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 1079.76,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "PED PRO AD Large Breed 3f-20kg MRP6930",
+        "hsn": "613G3HYDA",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 11997.32,
+        "qty": 4,
+        "sgst_tax": {
+          "tax_amount": 1079.76,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "340",
+        "total_amount": 14156.84,
+        "unit_price": 2999.33,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 243.43,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "WHI POC Mackerel 3.0kg x4 MRP1120",
+        "hsn": "602F1PCHD4",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 2704.75,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": 243.43,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "360",
+        "total_amount": 3191.61,
+        "unit_price": 2704.75,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 563.81,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "WHI POC Tuna 3.0kg x4 MRP1010",
+        "hsn": "60661POCHD",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 6264.6,
+        "qty": 6,
+        "sgst_tax": {
+          "tax_amount": 563.81,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "370",
+        "total_amount": 7392.22,
+        "unit_price": 1044.1,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 3444.29,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "PED Adult CK&V1 20kg-LBL MRP3900",
+        "hsn": "613F3HYDA1",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 38269.92,
+        "qty": 4,
+        "sgst_tax": {
+          "tax_amount": 3444.29,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "380",
+        "total_amount": 45158.5,
+        "unit_price": 9567.48,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 3.24,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "PED PRO PUP Large Breed 3f 10kg MRP3920",
+        "hsn": "606C1HYDA",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 36,
+        "qty": 4,
+        "sgst_tax": {
+          "tax_amount": 3.24,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "390",
+        "total_amount": 42.48,
+        "unit_price": 9,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 2699.4,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "PED Ad&8-Pup 100% Veg 10kg-LBL MRP2800",
+        "hsn": "607F3HYDA1",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 29993.32,
+        "qty": 4,
+        "sgst_tax": {
+          "tax_amount": 2699.4,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "400",
+        "total_amount": 35392.12,
+        "unit_price": 7498.33,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 338.28,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Catsen UltraCrumpling Cat litter 10L-2MRF1540",
+        "hsn": "247C08LX02",
+        "igst_tax": null,
+        "line_item_discount": "0",
+        "net_amount": 3758.66,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 338.28,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "410",
+        "total_amount": 4435.22,
+        "unit_price": 1879.33,
+        "utsgst_tax": null
+      }
+    ],
+    "metadata": {
+      "classification_confidence": 0.3,
+      "doc_type": "invoice",
+      "page_count": 5,
+      "source_filename": "tmp7hr_xo6s.pdf"
+    },
+    "mode_of_payment": null,
+    "order_date": "10.04.2026",
+    "order_number": "17593781",
+    "place_of_delivery": "Karnataka",
+    "place_of_supply": "Karnataka",
+    "purchase_order": {
+      "delivery_date": "10.04.2026",
+      "purchaseorder_number": "17593781"
+    },
+    "seller": {
+      "address": "C/O TCI Cold Chain Solutions Ltd, Sy No. 30/3, 4, 5, 6, Kalkunte Agrahara village, Anugundhan halli, HOBLI, Hoskote, Bangalore-560067, Karnataka India",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "India",
+      "gst": "29AAACE6794JZ71",
+      "name": "Mars International India Pvt. Ltd",
+      "pan": null,
+      "pincode": "560067",
+      "state": "Karnataka"
+    },
+    "transaction_id": "7816044592"
+  }
+}

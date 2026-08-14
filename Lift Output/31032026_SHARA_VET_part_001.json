@@ -1,0 +1,488 @@
+{
+  "doc_type": "invoice",
+  "result": {
+    "adjustment": 0.44,
+    "bill_discount": "0.00",
+    "buyer": {
+      "address": "S No. 68,Sy No:374/1, NRI Layout, Kalkere Main Road, Ram Murthy Nagara, Bengaluru 29-KARNATAKA 560016",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "billing_address": "S No. 68,Sy No:374/1, NRI Layout, Kalkere Main Road, Ram Murthy Nagara, Bengaluru 560016",
+      "contact_details": {
+        "email": null,
+        "phone": "9663332742,9663332742"
+      },
+      "country": "India",
+      "gst": "29AACCL9011F1ZM",
+      "name": "M/s LASKA PETCARE SERVICES PVT LTD(NEW HO)",
+      "pan": null,
+      "pincode": "560016",
+      "shipping_address": "S No. 68,Sy No:374/1, NRI Layout, Kalkere Main Road, Ram Murthy Nagara, Bengaluru 560016",
+      "state": "Karnataka"
+    },
+    "date_time": "26/03/2026",
+    "invoice_date": "26/03/2026",
+    "invoice_id": "E573",
+    "invoice_number": "E573",
+    "invoice_value": 35348,
+    "line_items": [
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "CAT PRINTED COLLAR",
+        "hsn": "42010000",
+        "igst_tax": {
+          "tax_amount": 321.84,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 1788,
+        "qty": 12,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "1",
+        "total_amount": 2109.84,
+        "unit_price": 50,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "CLUB RANGE COLLAR S",
+        "hsn": "42010000",
+        "igst_tax": {
+          "tax_amount": 405.9,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 2255,
+        "qty": 11,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "2",
+        "total_amount": 2660.9,
+        "unit_price": 50,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "CRISS CROSS DOG LEASH XS",
+        "hsn": "42010000",
+        "igst_tax": {
+          "tax_amount": 351,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 1950,
+        "qty": 10,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "3",
+        "total_amount": 2301,
+        "unit_price": 50,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "LITTER SCOOP",
+        "hsn": "39241010",
+        "igst_tax": {
+          "tax_amount": 453.6,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 2520,
+        "qty": 21,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "4",
+        "total_amount": 2973.6,
+        "unit_price": 50,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "MELANGE REGU COLLAR M",
+        "hsn": "42010000",
+        "igst_tax": {
+          "tax_amount": 688.5,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 3825,
+        "qty": 17,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "5",
+        "total_amount": 4513.5,
+        "unit_price": 50,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "PET WALK CLS COLLAR XS",
+        "hsn": "42010000",
+        "igst_tax": {
+          "tax_amount": 27.9,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 155,
+        "qty": 5,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "6",
+        "total_amount": 182.9,
+        "unit_price": 50,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "PET WALK CLS COLLAR S",
+        "hsn": "42010000",
+        "igst_tax": {
+          "tax_amount": 66.6,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 370,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "7",
+        "total_amount": 436.6,
+        "unit_price": 50,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "PET WALK CLS COLLAR L",
+        "hsn": "42010000",
+        "igst_tax": {
+          "tax_amount": 97.2,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 540,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "8",
+        "total_amount": 637.2,
+        "unit_price": 50,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "PET WALK CLS LEASH M",
+        "hsn": "42010000",
+        "igst_tax": {
+          "tax_amount": 95.4,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 530,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "9",
+        "total_amount": 625.4,
+        "unit_price": 50,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "PET WIPES",
+        "hsn": "33059090",
+        "igst_tax": {
+          "tax_amount": 1939.14,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 10773,
+        "qty": 27,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "10",
+        "total_amount": 12712.14,
+        "unit_price": 50,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "PET'S POT WIPES",
+        "hsn": "33059090",
+        "igst_tax": {
+          "tax_amount": 877.5,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 4875,
+        "qty": 15,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "11",
+        "total_amount": 5752.5,
+        "unit_price": 50,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ROPE LEASH-HD S",
+        "hsn": "42010000",
+        "igst_tax": {
+          "tax_amount": 1215,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 6750,
+        "qty": 15,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "12",
+        "total_amount": 7965,
+        "unit_price": 50,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ROPE LEASH-HD L",
+        "hsn": "42010000",
+        "igst_tax": {
+          "tax_amount": 2340,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 13000,
+        "qty": 20,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "13",
+        "total_amount": 15340,
+        "unit_price": 50,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ROPE LEASH-MELANGE M",
+        "hsn": "42010000",
+        "igst_tax": {
+          "tax_amount": 718.56,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 3992,
+        "qty": 8,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "14",
+        "total_amount": 4710.56,
+        "unit_price": 50,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ROPE LEASH-MELANGE L",
+        "hsn": "42010000",
+        "igst_tax": {
+          "tax_amount": 970.38,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 5391,
+        "qty": 9,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "15",
+        "total_amount": 6361.38,
+        "unit_price": 50,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ROPE LEASH-HD XS",
+        "hsn": "42010000",
+        "igst_tax": {
+          "tax_amount": 215.46,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0.0",
+        "net_amount": 1197,
+        "qty": 3,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "16",
+        "total_amount": 1412.46,
+        "unit_price": 50,
+        "utsgst_tax": null
+      }
+    ],
+    "metadata": {
+      "classification_confidence": 0.3,
+      "doc_type": "invoice",
+      "page_count": 1,
+      "source_filename": "tmp6fuhorxf.pdf"
+    },
+    "mode_of_payment": null,
+    "order_date": null,
+    "order_number": "PHONE",
+    "place_of_delivery": "Karnataka",
+    "place_of_supply": "Karnataka",
+    "purchase_order": {
+      "delivery_date": null,
+      "purchaseorder_number": "PHONE"
+    },
+    "seller": {
+      "address": "#75, Ground Floor, 1ST Main, Cheeranjeevi Layout ,Kempapura, Hebbal, Bangalore 560024.",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "contact_details": {
+        "email": "raj.sharavet@gmail.com",
+        "phone": "9980676011"
+      },
+      "country": "India",
+      "gst": "29AAXC57593Q1ZO",
+      "name": "SHARA VET PHARMA PVT LTD",
+      "pan": "AAXC57593Q",
+      "pincode": "560024",
+      "state": "Karnataka"
+    },
+    "transaction_id": "E573"
+  }
+}

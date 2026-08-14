@@ -1,0 +1,344 @@
+{
+  "batch_info": {
+    "total_files": 3,
+    "succeeded": 3,
+    "failed": 0,
+    "endpoint_id": "rtgsw3b1c5ttlq",
+    "timestamp": "2026-07-15 23:46:37"
+  },
+  "documents": [
+    {
+      "file": "13042025-Mars_PD119.pdf",
+      "status": "COMPLETED",
+      "doc_type": "invoice",
+      "error": null,
+      "result": {
+        "doc_type": "invoice",
+        "result": {
+          "adjustment": 0.2,
+          "bill_discount": "0.00",
+          "buyer": {
+            "address": "S.No.68, SyNo.374/1, NRI Layout, Kalkere Main Road Ram Murthy Nagar Bangalore 560016 Karnataka, India",
+            "bank_details": {
+              "account_name": null,
+              "account_number": null,
+              "bank_name": null,
+              "branch": null,
+              "ifsc": null
+            },
+            "billing_address": "S.No.68, SyNo.374/1, NRI Layout, Kalkere Main Road Ram Murthy Nagar Bangalore 560016 Karnataka, India",
+            "contact_details": {
+              "email": null,
+              "phone": "9606030531"
+            },
+            "country": "India",
+            "gst": "29AACCL9011F1ZM",
+            "name": "Laska Petcare Services Pvt Ltd",
+            "pan": null,
+            "pincode": "560016",
+            "shipping_address": "S.No.68, SyNo.374/1, NRI Layout, Kalkere Main Road Ram Murthy Nagar Bangalore 560016 Karnataka, India",
+            "state": "Karnataka"
+          },
+          "date_time": "06/04/2026",
+          "invoice_date": "06/04/2026",
+          "invoice_id": "9121140133",
+          "invoice_number": "9121140133",
+          "invoice_value": 68458,
+          "line_items": [
+            {
+              "cgst_tax": {
+                "tax_amount": 9.35,
+                "tax_rate": 9,
+                "tax_type": "CGST"
+              },
+              "description": "SHEBA TnPumk&Car 2x14x70g MRP80",
+              "hsn": "60033805",
+              "igst_tax": null,
+              "line_item_discount": "0",
+              "net_amount": 103.86,
+              "qty": 33,
+              "sgst_tax": {
+                "tax_amount": 9.35,
+                "tax_rate": 9,
+                "tax_type": "SGST"
+              },
+              "sl.no": "20",
+              "total_amount": 53.22,
+              "unit_price": 1366.78,
+              "utsgst_tax": null
+            },
+            {
+              "cgst_tax": {
+                "tax_amount": 1.16,
+                "tax_rate": 9,
+                "tax_type": "CGST"
+              },
+              "description": "SHB MELTY Sasami Selection 240g*20MRP529",
+              "hsn": "60012400",
+              "igst_tax": null,
+              "line_item_discount": "0",
+              "net_amount": 12.91,
+              "qty": 2,
+              "sgst_tax": {
+                "tax_amount": 1.16,
+                "tax_rate": 9,
+                "tax_type": "SGST"
+              },
+              "sl.no": "280",
+              "total_amount": 15.24,
+              "unit_price": 6455.61,
+              "utsgst_tax": null
+            }
+          ],
+          "metadata": {
+            "classification_confidence": 0.3,
+            "doc_type": "invoice",
+            "page_count": 1,
+            "source_filename": "tmpmbxpcvak.pdf"
+          },
+          "mode_of_payment": null,
+          "order_date": "01/04/2026",
+          "order_number": "Laska310326",
+          "place_of_delivery": "Karnataka",
+          "place_of_supply": "Karnataka",
+          "purchase_order": {
+            "delivery_date": "01/04/2026",
+            "purchaseorder_number": "Laska310326"
+          },
+          "seller": {
+            "address": "C/O. TCI Cold Chain Solutions Ltd Sy No. 30/3,4,5,6 kalukunte Agrahara village Anugoundan halli,HOBLI, Hoskote Taluk Bangalore 560067 Karnataka India",
+            "bank_details": {
+              "account_name": null,
+              "account_number": null,
+              "bank_name": null,
+              "branch": null,
+              "ifsc": null
+            },
+            "contact_details": {
+              "email": null,
+              "phone": null
+            },
+            "country": "India",
+            "gst": "29AAACE6794JZ21",
+            "name": "Mars International India Pvt. Ltd.",
+            "pan": null,
+            "pincode": "560067",
+            "state": "Karnataka"
+          },
+          "transaction_id": "9121140133"
+        }
+      },
+      "timing": {
+        "delay_s": 31.237,
+        "exec_s": 221.761,
+        "total_s": 260.2863371372223
+      }
+    },
+    {
+      "file": "16012026_GNV_7677.pdf",
+      "status": "COMPLETED",
+      "doc_type": "invoice",
+      "error": null,
+      "result": {
+        "doc_type": "invoice",
+        "result": {
+          "adjustment": -0.23,
+          "bill_discount": "0.00",
+          "buyer": {
+            "address": "Ground Floor, NO 30/4, pride Quadra above Viva Showroom Hebbal Hebbal Kempapura Bengaluru 560024 Karnataka India",
+            "bank_details": {
+              "account_name": null,
+              "account_number": null,
+              "bank_name": null,
+              "branch": null,
+              "ifsc": null
+            },
+            "billing_address": "Ground Floor, NO 30/4, pride Quadra above Viva Showroom Hebbal Hebbal Kempapura Bengaluru 560024 Karnataka India",
+            "contact_details": {
+              "email": null,
+              "phone": "9606030531"
+            },
+            "country": "India",
+            "gst": "29AAACL9011F1ZM",
+            "name": "LASKA PETCARE SERVICES PRIVATE LIMITED",
+            "pan": null,
+            "pincode": "560024",
+            "shipping_address": "S.No.68, Sy.No.374/1, NRI Layout,, Kalkere Main Road Ram Murthy Nagar Bengaluru 560016 Karnataka India",
+            "state": "Karnataka"
+          },
+          "date_time": "07/01/2026",
+          "invoice_date": "07/01/2026",
+          "invoice_id": "N25263584",
+          "invoice_number": "N25263584",
+          "invoice_value": 8469,
+          "line_items": [
+            {
+              "cgst_tax": null,
+              "description": "Acana Sport & Agility_Large_11.4 Kg",
+              "hsn": "23091000",
+              "igst_tax": {
+                "tax_amount": 1291.92,
+                "tax_rate": 18,
+                "tax_type": "IGST"
+              },
+              "line_item_discount": "23.0",
+              "net_amount": 7177.31,
+              "qty": 1,
+              "sgst_tax": null,
+              "sl.no": "1",
+              "total_amount": 8469.23,
+              "unit_price": 10999,
+              "utsgst_tax": null
+            }
+          ],
+          "metadata": {
+            "classification_confidence": 0.3,
+            "doc_type": "invoice",
+            "page_count": 1,
+            "source_filename": "tmpins6mmva.pdf"
+          },
+          "mode_of_payment": "Postpaid - 28",
+          "order_date": null,
+          "order_number": "SON/25-26-1905",
+          "place_of_delivery": null,
+          "place_of_supply": "Karnataka (29)",
+          "purchase_order": {
+            "delivery_date": null,
+            "purchaseorder_number": "SON/25-26-1905"
+          },
+          "seller": {
+            "address": "C-201 Ground Floor Sector 63 Noida Uttar Pradesh 201301 India",
+            "bank_details": {
+              "account_name": null,
+              "account_number": null,
+              "bank_name": null,
+              "branch": null,
+              "ifsc": null
+            },
+            "contact_details": {
+              "email": null,
+              "phone": null
+            },
+            "country": "India",
+            "gst": "09AAFCG3865K1Z5",
+            "name": "GNV COMMODITIES PRIVATE LIMITED",
+            "pan": null,
+            "pincode": "201301",
+            "state": "Uttar Pradesh"
+          },
+          "transaction_id": "N25263584"
+        }
+      },
+      "timing": {
+        "delay_s": 0.124,
+        "exec_s": 59.767,
+        "total_s": 65.92918705940247
+      }
+    },
+    {
+      "file": "KA-2627-6648.pdf",
+      "status": "COMPLETED",
+      "doc_type": "invoice",
+      "error": null,
+      "result": {
+        "doc_type": "invoice",
+        "result": {
+          "adjustment": 0,
+          "bill_discount": "0.00",
+          "buyer": {
+            "address": "Building 2 ( Wh 2), Plot no. 12/P2 (IT Sector), Hitech, Defence and Aerospace Park, Devanahalli, Bengaluru, Karnataka, 562149, India",
+            "bank_details": {
+              "account_name": null,
+              "account_number": null,
+              "bank_name": null,
+              "branch": null,
+              "ifsc": null
+            },
+            "billing_address": "Building 2 ( Wh 2), Plot no. 12/P2 (IT Sector), Hitech, Defence and Aerospace Park, Devanahalli, Bengaluru, Karnataka, 562149, India",
+            "contact_details": {
+              "email": null,
+              "phone": null
+            },
+            "country": "India",
+            "gst": "29AAICE5520C2ZU",
+            "name": "ESCA Consumer Health Private Limited",
+            "pan": null,
+            "pincode": "562149",
+            "shipping_address": "Building 2 ( Wh 2), Plot no. 12/P2 (IT Sector), Hitech, Defence and Aerospace Park, Devanahalli, Bengaluru, Karnataka, 562149, India",
+            "state": "Karnataka"
+          },
+          "date_time": "30/04/2026",
+          "invoice_date": "30/04/2026",
+          "invoice_id": "KA-2627-6648",
+          "invoice_number": "KA-2627-6648",
+          "invoice_value": 8229.32,
+          "line_items": [
+            {
+              "cgst_tax": {
+                "tax_amount": 627.66,
+                "tax_rate": 9,
+                "tax_type": "CGST"
+              },
+              "description": "Fixed Closing Fee",
+              "hsn": "998599",
+              "igst_tax": null,
+              "line_item_discount": "0",
+              "net_amount": 6974,
+              "qty": 1,
+              "sgst_tax": {
+                "tax_amount": 627.66,
+                "tax_rate": 9,
+                "tax_type": "SGST"
+              },
+              "sl.no": "1",
+              "total_amount": 8229.32,
+              "unit_price": 6974,
+              "utsgst_tax": null
+            }
+          ],
+          "metadata": {
+            "classification_confidence": 0.95,
+            "doc_type": "invoice",
+            "page_count": 4,
+            "source_filename": "tmp_jrtg0r2.pdf"
+          },
+          "mode_of_payment": null,
+          "order_date": null,
+          "order_number": null,
+          "place_of_delivery": null,
+          "place_of_supply": "Karnataka",
+          "purchase_order": {
+            "delivery_date": null,
+            "purchaseorder_number": null
+          },
+          "seller": {
+            "address": "Sattva Horizon, Survey No 6/1 and 7/1, Vinayak Nagar, Kattigenahalli, Venkataala Village, Yelahanka Hobli, Bengaluru, Karnataka – 560064, India",
+            "bank_details": {
+              "account_name": null,
+              "account_number": null,
+              "bank_name": null,
+              "branch": null,
+              "ifsc": null
+            },
+            "contact_details": {
+              "email": "customer-service@amazon.in",
+              "phone": "+91 89 33420300"
+            },
+            "country": "India",
+            "gst": "29AAICA3918J1ZE",
+            "name": "Amazon Seller Services Private Limited",
+            "pan": "AAICA3918J",
+            "pincode": "560064",
+            "state": "Karnataka"
+          },
+          "transaction_id": "KA-2627-6648"
+        }
+      },
+      "timing": {
+        "delay_s": 0.104,
+        "exec_s": 57.488,
+        "total_s": 60.21802854537964
+      }
+    }
+  ]
+}

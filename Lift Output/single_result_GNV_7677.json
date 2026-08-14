@@ -1,0 +1,90 @@
+{
+  "doc_type": "invoice",
+  "result": {
+    "adjustment": -0.23,
+    "bill_discount": "0.00",
+    "buyer": {
+      "address": "Ground Floor, NO 30/4, pride Quadra above Viva Showroom Hebbal Hebbal Kempapura Bengaluru 560024 Karnataka India",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "billing_address": "Ground Floor, NO 30/4, pride Quadra above Viva Showroom Hebbal Hebbal Kempapura Bengaluru 560024 Karnataka India",
+      "contact_details": {
+        "email": null,
+        "phone": "9606030531"
+      },
+      "country": "India",
+      "gst": "29AAACL9011F1ZM",
+      "name": "LASKA PETCARE SERVICES PRIVATE LIMITED",
+      "pan": null,
+      "pincode": "560024",
+      "shipping_address": "S.No.68, Sy.No.374/1, NRI Layout,, Kalkere Main Road Ram Murthy Nagar Bengaluru 560016 Karnataka India",
+      "state": "Karnataka"
+    },
+    "date_time": "07/01/2026",
+    "invoice_date": "07/01/2026",
+    "invoice_id": "N25263584",
+    "invoice_number": "N25263584",
+    "invoice_value": 8469,
+    "line_items": [
+      {
+        "cgst_tax": null,
+        "description": "Acana Sport & Agility_Large_11.4 Kg",
+        "hsn": "23091000",
+        "igst_tax": {
+          "tax_amount": 1291.92,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "2519.77",
+        "net_amount": 7177.31,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "1",
+        "total_amount": 8469.23,
+        "unit_price": 10999,
+        "utsgst_tax": null
+      }
+    ],
+    "metadata": {
+      "classification_confidence": 0.3,
+      "doc_type": "invoice",
+      "page_count": 1,
+      "source_filename": "tmphl9hvc2z.pdf"
+    },
+    "mode_of_payment": "Postpaid",
+    "order_date": "07/01/2026",
+    "order_number": "SON/25-26-1905",
+    "place_of_delivery": "Karnataka (29)",
+    "place_of_supply": "Karnataka (29)",
+    "purchase_order": {
+      "delivery_date": "07/01/2026",
+      "purchaseorder_number": "SON/25-26-1905"
+    },
+    "seller": {
+      "address": "C-201 Ground Floor Sector 63 Noida Uttar Pradesh 201301",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "India",
+      "gst": "09AAFCG3865K1Z5",
+      "name": "GNV COMMODITIES PRIVATE LIMITED",
+      "pan": null,
+      "pincode": "201301",
+      "state": "Uttar Pradesh"
+    },
+    "transaction_id": "N25263584"
+  }
+}

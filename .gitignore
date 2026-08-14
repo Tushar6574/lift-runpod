@@ -1,0 +1,12 @@
+__pycache__/
+*.pyc
+*.pyo
+*.pdf
+*.docx
+*.xlsx
+.env
+*.egg-info/
+.venv/
+.ipynb_checkpoints/
+.DS_Store
+Thumbs.db

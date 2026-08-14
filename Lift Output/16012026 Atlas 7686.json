@@ -1,0 +1,402 @@
+{
+  "doc_type": "invoice",
+  "result": {
+    "adjustment": 0,
+    "bill_discount": "0.00",
+    "buyer": {
+      "address": "S No.68, 5th No.37/1, NRI Layout, Eswari Industrial Estate, Banerghatta Road, Hulimavu Main Road, Bengaluru, Bengaluru Urban, Karnataka, 560016",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "billing_address": "S No.68, 5th No.37/1, NRI Layout, Eswari Industrial Estate, Banerghatta Road, Hulimavu Main Road, Bengaluru, Bengaluru Urban, Karnataka, 560016",
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "India",
+      "gst": "29AACCL9011F1ZM",
+      "name": "LASKA PET CARE (DOG MY CATS)",
+      "pan": "AACCL9011F",
+      "pincode": "560016",
+      "shipping_address": "S No.68, 5th No.37/1, NRI Layout, Eswari Industrial Estate, Banerghatta Road, Hulimavu Main Road, Bengaluru, Bengaluru Urban, Karnataka, 560016",
+      "state": "Karnataka"
+    },
+    "date_time": "13/01/2026",
+    "invoice_date": "13/01/2026",
+    "invoice_id": "PR2600830",
+    "invoice_number": "PR2600830",
+    "invoice_value": 127148.47,
+    "line_items": [
+      {
+        "cgst_tax": {
+          "tax_amount": 67.12,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Supercoat ADT Healthy Weight 433g IN",
+        "hsn": "5254833C6",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 745.76,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": 67.12,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "1",
+        "total_amount": 880,
+        "unit_price": 745.76,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 307.19,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "Supercoat Adult Allured chicken1014g IN",
+        "hsn": "51484832A",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 3413.22,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 307.19,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "2",
+        "total_amount": 4027.6,
+        "unit_price": 1706.61,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 524.75,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "SUPERCOAT Adult Allureed Chkn 200g IN",
+        "hsn": "50144832A",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 5830.5,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 524.75,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "3",
+        "total_amount": 6880,
+        "unit_price": 2915.25,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 33.86,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FRISKIES Seafood 12X200g IN",
+        "hsn": "50154832C",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 376.27,
+        "qty": 3,
+        "sgst_tax": {
+          "tax_amount": 33.86,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "4",
+        "total_amount": 443.99,
+        "unit_price": 125.42,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 3.36,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FRISKIES Seafood 12X200g IN",
+        "hsn": "51729845",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 37.29,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": 3.36,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "5",
+        "total_amount": 43.99,
+        "unit_price": 37.29,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 3.36,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FRISKIES Seafood 12X200g IN",
+        "hsn": "51969845",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 37.29,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": 3.36,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "6",
+        "total_amount": 43.99,
+        "unit_price": 37.29,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FRISKIES Seafood 12X200g IN",
+        "hsn": "52009845",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 0,
+        "qty": 0,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "7",
+        "total_amount": 0,
+        "unit_price": 37.29,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 100.68,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FRISKIES Seafood 12X200g IN",
+        "hsn": "52009845",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 1118.7,
+        "qty": 30,
+        "sgst_tax": {
+          "tax_amount": 100.68,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "8",
+        "total_amount": 1320.06,
+        "unit_price": 37.29,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FRISKIES Seafood 12X200g IN",
+        "hsn": "52009845",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 0,
+        "qty": 0,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "9",
+        "total_amount": 0,
+        "unit_price": 37.29,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FRISKIES Seafood 12X200g IN",
+        "hsn": "52009845",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 0,
+        "qty": 0,
+        "sgst_tax": {
+          "tax_amount": 0,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "10",
+        "total_amount": 0,
+        "unit_price": 37.29,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 8819.95,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FRISKIES Seafood 12X200g IN",
+        "hsn": "5124832DA",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 97999.4,
+        "qty": 380,
+        "sgst_tax": {
+          "tax_amount": 8819.95,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "11",
+        "total_amount": 115639.3,
+        "unit_price": 257.63,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 54.31,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FRISKIES Seafood 12X200g IN",
+        "hsn": "52144832C8",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 603.39,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": 54.31,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "12",
+        "total_amount": 712.01,
+        "unit_price": 603.39,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 120.81,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FRISKIES Seafood 12X200g IN",
+        "hsn": "42429845",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 1342.38,
+        "qty": 3,
+        "sgst_tax": {
+          "tax_amount": 120.81,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "13",
+        "total_amount": 1584,
+        "unit_price": 447.46,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 108.61,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FRISKIES Seafood 12X200g IN",
+        "hsn": "50884832CA",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 1206.78,
+        "qty": 2,
+        "sgst_tax": {
+          "tax_amount": 108.61,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "14",
+        "total_amount": 1424,
+        "unit_price": 603.39,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 54.31,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "FRISKIES Seafood 12X200g IN",
+        "hsn": "50884832CC",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 603.39,
+        "qty": 1,
+        "sgst_tax": {
+          "tax_amount": 54.31,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "15",
+        "total_amount": 712.01,
+        "unit_price": 603.39,
+        "utsgst_tax": null
+      }
+    ],
+    "metadata": {
+      "classification_confidence": 0.3,
+      "doc_type": "invoice",
+      "page_count": 2,
+      "source_filename": "tmpj64cgrzc.pdf"
+    },
+    "mode_of_payment": null,
+    "order_date": null,
+    "order_number": null,
+    "place_of_delivery": "Karnataka",
+    "place_of_supply": "Karnataka",
+    "purchase_order": {
+      "delivery_date": null,
+      "purchaseorder_number": null
+    },
+    "seller": {
+      "address": "S No.68, 5th No.37/1, NRI Layout, Eswari Industrial Estate, Banerghatta Road, Hulimavu Main Road, Bengaluru, Bengaluru Urban, Karnataka, 560016",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "India",
+      "gst": "29AABCA88887128",
+      "name": "ATLAS DISTRIBUTORS PRIVATE LIMITED",
+      "pan": "AABCA88887F",
+      "pincode": "560016",
+      "state": "Karnataka"
+    },
+    "transaction_id": "PR2600830"
+  }
+}

@@ -1,0 +1,77 @@
+{
+  "delayTime": 133,
+  "executionTime": 21408,
+  "id": "d3825c38-dc0d-4099-9947-08ca96a73841-e1",
+  "output": {
+    "layout_blocks": [
+      {
+        "fields": {
+          "seller_address": "Redmond, WA",
+          "seller_gstin": null,
+          "seller_name": "Microsoft"
+        },
+        "label": "seller_details",
+        "type": "header"
+      },
+      {
+        "fields": {
+          "buyer_address": null,
+          "buyer_gstin": null,
+          "buyer_name": null,
+          "buyer_state_code": null
+        },
+        "label": "buyer_details",
+        "type": "header"
+      },
+      {
+        "fields": {},
+        "label": "line_items",
+        "rows": [],
+        "type": "table"
+      },
+      {
+        "fields": {
+          "cgst": [],
+          "igst": [],
+          "sgst": [],
+          "total_taxable_value": null
+        },
+        "label": "tax_summary",
+        "type": "footer"
+      },
+      {
+        "fields": {
+          "grand_total": null,
+          "round_off": null,
+          "total_before_tax": null,
+          "total_tax_amount": null
+        },
+        "label": "totals",
+        "type": "footer"
+      },
+      {
+        "fields": {
+          "account_number": null,
+          "bank_name": null,
+          "branch": null,
+          "ifsc_code": null
+        },
+        "label": "bank_details",
+        "type": "footer"
+      }
+    ],
+    "metadata": {
+      "filename": "tmpj95s1mki.pdf",
+      "page_count": 10
+    },
+    "pipeline": "lift-vllm-v1",
+    "top_level_fields": {
+      "amount_in_words": null,
+      "invoice_date": null,
+      "invoice_number": null,
+      "place_of_supply": null
+    }
+  },
+  "status": "COMPLETED",
+  "workerId": "5rc5veyy0e89st"
+}

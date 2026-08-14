@@ -1,0 +1,1260 @@
+{
+  "doc_type": "invoice",
+  "result": {
+    "adjustment": 0.35,
+    "bill_discount": "0.00",
+    "buyer": {
+      "address": "Ground Floor, No 30/4, ,Pride Quadra above Viva Showroom Hebbal, Hebbal Kempapura, BANGALORE Pin: 560024",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "billing_address": "Ground Floor, No 30/4, ,Pride Quadra above Viva Showroom Hebbal, Hebbal Kempapura, BANGALORE Pin: 560024",
+      "contact_details": {
+        "email": null,
+        "phone": "9606230525,080-65000286"
+      },
+      "country": "India",
+      "gst": "29AACCL9011F1ZM",
+      "name": "LASKA PETCARE SERVICES PRIVATE LIMITED - CUS873",
+      "pan": "AACCL9011F",
+      "pincode": "560024",
+      "shipping_address": "01 THE PET PROJECT S.NO.68, SYNO.374/1, NRI LAYOUT, KALKERE MAIN ROAD RAM MURTHY ,NAGAR, BANGALORE Phone:6363821244 , DI No:",
+      "state": "KARNATAKA"
+    },
+    "date_time": "18/02/2026",
+    "invoice_date": "18/02/2026",
+    "invoice_id": "2500073007843",
+    "invoice_number": "2500073007843",
+    "invoice_value": 371078,
+    "line_items": [
+      {
+        "cgst_tax": {
+          "tax_amount": 2.5,
+          "tax_rate": 2.5,
+          "tax_type": "CGST"
+        },
+        "description": "HAPPY CAT - BENTONITE CAT LITTER 10 KGS",
+        "hsn": "28081090",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 20304.8,
+        "qty": 40,
+        "sgst_tax": {
+          "tax_amount": 2.5,
+          "tax_rate": 2.5,
+          "tax_type": "SGST"
+        },
+        "sl.no": "1",
+        "total_amount": 21320.04,
+        "unit_price": 507.62,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 2.5,
+          "tax_rate": 2.5,
+          "tax_type": "CGST"
+        },
+        "description": "HAPPY CAT - BENTONITE CAT LITTER 5 KGS",
+        "hsn": "25081090",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 4358.08,
+        "qty": 16,
+        "sgst_tax": {
+          "tax_amount": 2.5,
+          "tax_rate": 2.5,
+          "tax_type": "SGST"
+        },
+        "sl.no": "2",
+        "total_amount": 4575.98,
+        "unit_price": 272.38,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O CANNED SEAFOOD 400 GMS",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 610.14,
+        "qty": 6,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "3",
+        "total_amount": 719.96,
+        "unit_price": 101.69,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O CHICKEN & VEG 450 GMS",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 2230.92,
+        "qty": 18,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "4",
+        "total_amount": 2632.48,
+        "unit_price": 123.94,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O CHICKEN & VEG 1.2 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 3432.24,
+        "qty": 12,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "5",
+        "total_amount": 4050.04,
+        "unit_price": 286.02,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O CHICKEN & VEG 7 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 9699.13,
+        "qty": 7,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "6",
+        "total_amount": 11444.97,
+        "unit_price": 1385.59,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O CREAMY(PK 4) BONITO 60G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "183.05",
+        "net_amount": 2867.83,
+        "qty": 48,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "7",
+        "total_amount": 3384.03,
+        "unit_price": 63.56,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O CREAMY(PK 4)CHICKEN & LIVER 60G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "76.27",
+        "net_amount": 1449.17,
+        "qty": 24,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "8",
+        "total_amount": 1710.03,
+        "unit_price": 63.56,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O CREAMY(PK 4)CHICKEN & PUMPKIN FLAVOR 60G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "183.05",
+        "net_amount": 2867.83,
+        "qty": 48,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "9",
+        "total_amount": 3384.03,
+        "unit_price": 63.56,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O CREAMY(PK 4)CRAB 60G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "183.05",
+        "net_amount": 2867.83,
+        "qty": 48,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "10",
+        "total_amount": 3384.03,
+        "unit_price": 63.56,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O CREAMY(PK 4)TUNA & TOMATO FLAVOR 60G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "183.05",
+        "net_amount": 2867.83,
+        "qty": 48,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "11",
+        "total_amount": 3384.03,
+        "unit_price": 63.56,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O CREAMY(PK 4)TUNA WITH GOAT MILK FLAVOR 60G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "183.05",
+        "net_amount": 2867.83,
+        "qty": 48,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "12",
+        "total_amount": 3384.03,
+        "unit_price": 63.56,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O CREAMY(PK20) BONITO 300 G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "129.66",
+        "net_amount": 3111.9,
+        "qty": 12,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "13",
+        "total_amount": 3672.04,
+        "unit_price": 270.13,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O CREAMY(PK20) CHICKEN & LIVER 300 G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "129.66",
+        "net_amount": 3111.9,
+        "qty": 12,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "14",
+        "total_amount": 3672.04,
+        "unit_price": 270.13,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O CREAMY(PK20)TREATS CRAB 300 G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "63.0",
+        "net_amount": 6094.13,
+        "qty": 24,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "15",
+        "total_amount": 7191.07,
+        "unit_price": 270.13,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O DELIGHT POUCH TUNA IN GRAVY 70G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "4.0",
+        "net_amount": 4100.2,
+        "qty": 96,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "16",
+        "total_amount": 4838.24,
+        "unit_price": 44.49,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O DELIGHT POUCH TUNA IN JELLY D1 70 G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "3.2",
+        "net_amount": 10335.92,
+        "qty": 240,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "17",
+        "total_amount": 12196.38,
+        "unit_price": 44.49,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O DELIGHT POUCH TUNA WITH BONITO IN JELLY D2 70 G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "3.2",
+        "net_amount": 10335.92,
+        "qty": 240,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "18",
+        "total_amount": 12196.38,
+        "unit_price": 44.49,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O DELIGHT POUCH TUNA WITH CHEESE IN GRAVY 70G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "2.67",
+        "net_amount": 4157.15,
+        "qty": 96,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "19",
+        "total_amount": 4905.43,
+        "unit_price": 44.49,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O DELIGHT POUCH TUNA WITH CHEESE IN GRAVY 70G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "2.67",
+        "net_amount": 2078.57,
+        "qty": 48,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "20",
+        "total_amount": 2452.71,
+        "unit_price": 44.49,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O DELIGHT POUCH TUNA WITH CHICKEN FLAKE D3 70 G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "3.2",
+        "net_amount": 10335.92,
+        "qty": 240,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "21",
+        "total_amount": 12196.38,
+        "unit_price": 44.49,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O DELIGHT POUCH TUNA WITH CRAB IN JELLY D4 70 G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "3.2",
+        "net_amount": 10335.92,
+        "qty": 240,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "22",
+        "total_amount": 12196.38,
+        "unit_price": 44.49,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O DELIGHT POUCH TUNA WITH SHRIMP IN GRAVY 70G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "2.67",
+        "net_amount": 6235.72,
+        "qty": 144,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "23",
+        "total_amount": 7358.14,
+        "unit_price": 44.49,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O KITTEN OCEAN FISH 2.8 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 4891.36,
+        "qty": 8,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "24",
+        "total_amount": 5760,
+        "unit_price": 610.17,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O KITTEN OCEANFISH 400 GMS",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 2230.92,
+        "qty": 18,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "25",
+        "total_amount": 2632.48,
+        "unit_price": 123.94,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O MACKERAL 450 GMS",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "3.0",
+        "net_amount": 2163.99,
+        "qty": 18,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "26",
+        "total_amount": 2553.51,
+        "unit_price": 123.94,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O MACKERAL 1.2 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 3432.24,
+        "qty": 12,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "27",
+        "total_amount": 4050.04,
+        "unit_price": 286.02,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O MACKERAL 3 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 5135.6,
+        "qty": 8,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "28",
+        "total_amount": 6060,
+        "unit_price": 641.95,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O PERSIAN 400 GMS",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 2230.92,
+        "qty": 18,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "29",
+        "total_amount": 2632.48,
+        "unit_price": 123.94,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O PERSIAN 1.1 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 6711.84,
+        "qty": 24,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "30",
+        "total_amount": 7919.98,
+        "unit_price": 279.66,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O PERSIAN 2.8 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "6.0",
+        "net_amount": 6810.96,
+        "qty": 12,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "31",
+        "total_amount": 8036.96,
+        "unit_price": 603.81,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O PERSIAN 6.8 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 20211.9,
+        "qty": 15,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "32",
+        "total_amount": 23850.04,
+        "unit_price": 1347.46,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O PERSIAN KITTEN 400 GMS",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 2345.4,
+        "qty": 18,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "33",
+        "total_amount": 2767.58,
+        "unit_price": 130.3,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O PERSIAN KITTEN 1.1 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 6864.48,
+        "qty": 24,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "34",
+        "total_amount": 8100.08,
+        "unit_price": 286.02,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O PERSIAN KITTEN 6.8 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 27330.6,
+        "qty": 20,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "35",
+        "total_amount": 32250.1,
+        "unit_price": 1366.53,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O POUCH KITTEN CHICKEN CHUNK IN GRAVY 80 G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "4.0",
+        "net_amount": 7322.11,
+        "qty": 240,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "36",
+        "total_amount": 8640.09,
+        "unit_price": 31.78,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O POUCH (1) KITTEN TUNA & SARDINE JELLY 80 G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 7627.2,
+        "qty": 240,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "37",
+        "total_amount": 9000.1,
+        "unit_price": 31.78,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O POUCH (2) KITTEN TUNA 80 G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "4.0",
+        "net_amount": 7322.11,
+        "qty": 240,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "38",
+        "total_amount": 8640.09,
+        "unit_price": 31.78,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O POUCH ADULT CHICKEN CHUNK IN GRAVY 80 GMS",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "4.0",
+        "net_amount": 7322.11,
+        "qty": 240,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "39",
+        "total_amount": 8640.09,
+        "unit_price": 31.78,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O POUCH CHICKEN WITH RICE & CARROT 80 GRAMS",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "4.0",
+        "net_amount": 2928.84,
+        "qty": 96,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "40",
+        "total_amount": 3456.04,
+        "unit_price": 31.78,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O POUCH SALMON GRAVY 80 GMS",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "4.0",
+        "net_amount": 4393.27,
+        "qty": 144,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "41",
+        "total_amount": 5184.05,
+        "unit_price": 31.78,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O POUCH(3)OCEANFISH 80 G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "4.0",
+        "net_amount": 7322.11,
+        "qty": 240,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "42",
+        "total_amount": 8640.09,
+        "unit_price": 31.78,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O POUCH(6)TUNA WITH CHICKEN IN JELLY 80 G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "4.0",
+        "net_amount": 7322.11,
+        "qty": 240,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "43",
+        "total_amount": 8640.09,
+        "unit_price": 31.78,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O POUCH(7) MACKEREL IN JELLY 80 G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "4.0",
+        "net_amount": 4393.27,
+        "qty": 144,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "44",
+        "total_amount": 5184.05,
+        "unit_price": 31.78,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O SEAFOOD 450 GMS",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 2230.92,
+        "qty": 18,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "45",
+        "total_amount": 2632.48,
+        "unit_price": 123.94,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O SEAFOOD 1.2 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 3432.24,
+        "qty": 12,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "46",
+        "total_amount": 4050.04,
+        "unit_price": 286.02,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O SEAFOOD 3 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 5135.6,
+        "qty": 8,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "47",
+        "total_amount": 6060,
+        "unit_price": 641.95,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O SEAFOOD 7 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 11084.72,
+        "qty": 8,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "48",
+        "total_amount": 13079.96,
+        "unit_price": 1385.59,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O TUNA 450 GMS",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 2230.92,
+        "qty": 18,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "49",
+        "total_amount": 2632.48,
+        "unit_price": 123.94,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O TUNA 1.2 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 6864.48,
+        "qty": 24,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "50",
+        "total_amount": 8100.08,
+        "unit_price": 286.02,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O TUNA 3 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 2567.8,
+        "qty": 4,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "51",
+        "total_amount": 3030,
+        "unit_price": 641.95,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "ME-O TUNA 7 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "0.0",
+        "net_amount": 4156.77,
+        "qty": 3,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "52",
+        "total_amount": 4804.99,
+        "unit_price": 1385.59,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "SH- ADULT CHICKEN & LIVER 10 KG",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "3.33",
+        "net_amount": 4055.1,
+        "qty": 3,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "53",
+        "total_amount": 4785.02,
+        "unit_price": 1398.31,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "CGST"
+        },
+        "description": "SH- POUCH ADULT CHICKEN & LIVER CHUNK 80 G",
+        "hsn": "23091000",
+        "igst_tax": null,
+        "line_item_discount": "10.0",
+        "net_amount": 2471.04,
+        "qty": 96,
+        "sgst_tax": {
+          "tax_amount": 9,
+          "tax_rate": 9,
+          "tax_type": "SGST"
+        },
+        "sl.no": "54",
+        "total_amount": 2915.82,
+        "unit_price": 28.6,
+        "utsgst_tax": null
+      }
+    ],
+    "metadata": {
+      "classification_confidence": 0.3,
+      "doc_type": "invoice",
+      "page_count": 4,
+      "source_filename": "tmpn__3u1vv.pdf"
+    },
+    "mode_of_payment": null,
+    "order_date": null,
+    "order_number": null,
+    "place_of_delivery": "KARNATAKA",
+    "place_of_supply": "KARNATAKA",
+    "purchase_order": {
+      "delivery_date": null,
+      "purchaseorder_number": null
+    },
+    "seller": {
+      "address": "53/3, FIRST FLOOR, BOWRING HOSPITAL ROAD, SHIVAJINAGAR city: BANGALORE Pin: 560001",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "contact_details": {
+        "email": "multimarkindia@yahoo.com",
+        "phone": "080-41695449"
+      },
+      "country": "India",
+      "gst": "29AAYFM5304M1ZI",
+      "name": "MULTI MARK INDIA GROUP",
+      "pan": "AAYFM5304M",
+      "pincode": "560001",
+      "state": "KARNATAKA"
+    },
+    "transaction_id": "2500073007843"
+  }
+}

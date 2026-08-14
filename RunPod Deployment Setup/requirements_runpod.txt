@@ -1,0 +1,4 @@
+runpod
+lift-pdf[hf]>=0.1.1
+pypdfium2>=5.9.0
+# flash-attn  # install separately only if you need optimized HF attention; needs ninja + build tools

@@ -1,0 +1,163 @@
+{
+  "delayTime": 818087,
+  "executionTime": 229742,
+  "id": "994639ce-c3b0-4740-bd80-04d6308466c1-e2",
+  "output": {
+    "layout_blocks": [
+      {
+        "fields": {
+          "seller_address": "No 358 housing board colony news Yelahanka s new town news b sector Yelahanka new town Bangalore, YELAHANKA NEW TOWN, BENGALURU, Karnataka, 560064, 9164488100",
+          "seller_gstin": "29BTIPG6034N1Z8",
+          "seller_name": "ANJANADRI ENTERPRISES"
+        },
+        "label": "seller_details",
+        "type": "header"
+      },
+      {
+        "fields": {
+          "buyer_address": "Plot No 1253/P, 1262, SY No 165/166/167/168, Pragathi Nagar, Kukatpally, Hyderabad, Medchal Malkajgiri, Hyderabad, Telangana, 500072",
+          "buyer_gstin": "36AADCW4733A1ZM",
+          "buyer_name": "WORLDWIDE DELIGHTS PRIVATE LIMITED",
+          "buyer_state_code": "36"
+        },
+        "label": "buyer_details",
+        "type": "header"
+      },
+      {
+        "fields": {},
+        "label": "line_items",
+        "rows": [
+          {
+            "description": "VILLAGE COW GHEE 1 LITER",
+            "discount": 12096,
+            "hsn_code": "040590",
+            "quantity": 24,
+            "rate": 1260,
+            "sr_no": 1,
+            "taxable_value": 17280,
+            "unit": "PER EACH"
+          },
+          {
+            "description": "VILLAGE COW GHEE 500 ml",
+            "discount": 6240,
+            "hsn_code": "040590",
+            "quantity": 24,
+            "rate": 650,
+            "sr_no": 2,
+            "taxable_value": 8914.29,
+            "unit": "PER EACH"
+          },
+          {
+            "description": "VILLAGE COW GHEE 200 ml",
+            "discount": 2784,
+            "hsn_code": "040590",
+            "quantity": 24,
+            "rate": 290,
+            "sr_no": 3,
+            "taxable_value": 3977.14,
+            "unit": "PER EACH"
+          },
+          {
+            "description": "Village Honey 250 ML",
+            "discount": 2916,
+            "hsn_code": "04090000",
+            "quantity": 24,
+            "rate": 270,
+            "sr_no": 4,
+            "taxable_value": 3564,
+            "unit": "PER EACH"
+          },
+          {
+            "description": "Village Honey 500 ML",
+            "discount": 4536,
+            "hsn_code": "04090000",
+            "quantity": 24,
+            "rate": 420,
+            "sr_no": 5,
+            "taxable_value": 5544,
+            "unit": "PER EACH"
+          },
+          {
+            "description": "VILLAGE CINNAMON POWDER - 100GRM",
+            "discount": 384,
+            "hsn_code": "09104030",
+            "quantity": 6,
+            "rate": 160,
+            "sr_no": 6,
+            "taxable_value": 576,
+            "unit": "EACH"
+          },
+          {
+            "description": "VILLAGE TURMERIC POWDER - 100GRM",
+            "discount": 408,
+            "hsn_code": "09104030",
+            "quantity": 6,
+            "rate": 170,
+            "sr_no": 7,
+            "taxable_value": 612,
+            "unit": "EACH"
+          },
+          {
+            "description": "VILLAGE BUFFALO GHEE 200 GRM",
+            "discount": 1440,
+            "hsn_code": "040590",
+            "quantity": 12,
+            "rate": 300,
+            "sr_no": 8,
+            "taxable_value": 2160,
+            "unit": "PER EACH"
+          }
+        ],
+        "type": "table"
+      },
+      {
+        "fields": {
+          "cgst": null,
+          "igst": [
+            {
+              "amount": 2131.37,
+              "rate": 5
+            }
+          ],
+          "sgst": null,
+          "total_taxable_value": 42627.43
+        },
+        "label": "tax_summary",
+        "type": "footer"
+      },
+      {
+        "fields": {
+          "grand_total": 44759,
+          "round_off": 0.2,
+          "total_before_tax": 42627.43,
+          "total_tax_amount": 2131.37
+        },
+        "label": "totals",
+        "type": "footer"
+      },
+      {
+        "fields": {
+          "account_number": "4313068016",
+          "bank_name": "Kotak",
+          "branch": "Vijayanagar Bangalore",
+          "ifsc_code": "KKBK0008067"
+        },
+        "label": "bank_details",
+        "type": "footer"
+      }
+    ],
+    "metadata": {
+      "filename": "tmpmm5dty7c.pdf",
+      "page_count": 1
+    },
+    "pipeline": "lift-vllm-v1",
+    "top_level_fields": {
+      "amount_in_words": "Forty Four Thousand Seven Hundred Fifty Nine Rupees Only",
+      "invoice_date": "16/02/2026",
+      "invoice_number": "ANJ/2526/949",
+      "place_of_supply": "Karnataka"
+    }
+  },
+  "status": "COMPLETED",
+  "workerId": "5rc5veyy0e89st"
+}

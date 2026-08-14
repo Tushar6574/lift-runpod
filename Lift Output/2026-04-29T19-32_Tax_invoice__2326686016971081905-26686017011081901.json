@@ -1,0 +1,342 @@
+{
+  "doc_type": "invoice",
+  "result": {
+    "adjustment": 0,
+    "bill_discount": "0.00",
+    "buyer": {
+      "address": "",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "billing_address": "",
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "India",
+      "gst": null,
+      "name": "ESCA",
+      "pan": null,
+      "pincode": "",
+      "shipping_address": "",
+      "state": ""
+    },
+    "date_time": "29/04/2026",
+    "invoice_date": "29/04/2026",
+    "invoice_id": "FBADS-030-105906013",
+    "invoice_number": "FBADS-030-105906013",
+    "invoice_value": 14986,
+    "line_items": [
+      {
+        "cgst_tax": null,
+        "description": "06 | SPRAY 6+ | Sale | Creative Testing | 08-01-26 - CBO",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 11.46,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 63.68,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "1",
+        "total_amount": 75.14,
+        "unit_price": 63.68,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "06 | SPRAY 6+ | Sale | Creative Testing | 08-01-26 - CBO",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 223.54,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 1241.91,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "2",
+        "total_amount": 1465.45,
+        "unit_price": 1241.91,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "07 | SPRAY 2+ | Sale | Creative Testing | 13-01-26 - CBO",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 0.86,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 4.75,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "3",
+        "total_amount": 5.61,
+        "unit_price": 4.75,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "07 | SPRAY 2+ | Sale | Creative Testing | 13-01-26 - CBO",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 521.07,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 2894.84,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "4",
+        "total_amount": 3415.91,
+        "unit_price": 2894.84,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "05 | POPS | Sale | Creative Testing | 17-09-25 - CBO",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 2.83,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 15.7,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "5",
+        "total_amount": 18.53,
+        "unit_price": 15.7,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "05 | POPS | Sale | Creative Testing | 17-09-25 - CBO",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 703.26,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 3906.98,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "6",
+        "total_amount": 4610.24,
+        "unit_price": 3906.98,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "20 | CBO | POPS | OCM | Sales | 21-04-26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 0.05,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 0.27,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "7",
+        "total_amount": 0.32,
+        "unit_price": 0.27,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "20 | CBO | POPS | OCM | Sales | 21-04-26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 68.86,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 382.53,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "8",
+        "total_amount": 451.39,
+        "unit_price": 382.53,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "19 | CBO | SPRAY 2 + | OCM | Sales | 21-04-26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 0.12,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 0.66,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "9",
+        "total_amount": 0.78,
+        "unit_price": 0.66,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "19 | CBO | SPRAY 2 + | OCM | Sales | 21-04-26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 65.89,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 366.06,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "10",
+        "total_amount": 431.95,
+        "unit_price": 366.06,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "11 | Sale | Scaling | 10-01-26 – CBO",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 2.08,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 11.57,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "11",
+        "total_amount": 13.65,
+        "unit_price": 11.57,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "11 | Sale | Scaling | 10-01-26 – CBO",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 672.45,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 3735.81,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "12",
+        "total_amount": 4408.26,
+        "unit_price": 3735.81,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "14 | CBO | POPS | Cost per Result | 20-03-26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 9.78,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 54.31,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "13",
+        "total_amount": 64.09,
+        "unit_price": 54.31,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "15 | CBO | SPRAY 2+ | Cost per Result | 21-03-26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 3.72,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 20.69,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "14",
+        "total_amount": 24.41,
+        "unit_price": 20.69,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "13 | CBO | ATC | All Products | 18-03-26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 0.04,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 0.24,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "15",
+        "total_amount": 0.28,
+        "unit_price": 0.24,
+        "utsgst_tax": null
+      }
+    ],
+    "metadata": {
+      "classification_confidence": 0.95,
+      "doc_type": "invoice",
+      "page_count": 5,
+      "source_filename": "tmphui2vyfo.pdf"
+    },
+    "mode_of_payment": "Prepaid balance",
+    "order_date": null,
+    "order_number": null,
+    "place_of_delivery": null,
+    "place_of_supply": "Karnataka",
+    "purchase_order": {
+      "delivery_date": null,
+      "purchaseorder_number": null
+    },
+    "seller": {
+      "address": "DLF Atrna Block N, Jacaranda Marg, DLF City Phase II, Gurugram – 122002 Haryana, India",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "India",
+      "gst": "06AABCF5150G1ZZ",
+      "name": "Facebook India Online Services Pvt. Ltd.",
+      "pan": "AABCF5150G",
+      "pincode": "122002",
+      "state": "Haryana"
+    },
+    "transaction_id": "FBADS-030-105906013"
+  }
+}

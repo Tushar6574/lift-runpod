@@ -1,0 +1,108 @@
+{
+  "doc_type": "invoice",
+  "result": {
+    "adjustment": 0,
+    "bill_discount": "0.00",
+    "buyer": {
+      "address": "",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "billing_address": "",
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "India",
+      "gst": null,
+      "name": "ESCA - Wellopia (Testing)",
+      "pan": null,
+      "pincode": "",
+      "shipping_address": "",
+      "state": ""
+    },
+    "date_time": "29/04/2026",
+    "invoice_date": "29/04/2026",
+    "invoice_id": "ADS477-105816302",
+    "invoice_number": "ADS477-105816302",
+    "invoice_value": 2773.67,
+    "line_items": [
+      {
+        "cgst_tax": null,
+        "description": "04 | BOF | Sale | 18-04-2026 From 27 Apr 2026, 00:00 to 28 Apr 2026, 23:59",
+        "hsn": "998365",
+        "igst_tax": {
+          "tax_amount": 423.1,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 2350.57,
+        "qty": 1,
+        "sgst_tax": null,
+        "sl.no": "1",
+        "total_amount": 2773.67,
+        "unit_price": 2350.57,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "02 | Offers | Remarketing | ABO | 18 -04 -2026 – Copy 5,337 Impressions",
+        "hsn": "998365",
+        "igst_tax": {
+          "tax_amount": 423.1,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 2350.57,
+        "qty": 5337,
+        "sgst_tax": null,
+        "sl.no": "2",
+        "total_amount": 2773.67,
+        "unit_price": 0.44,
+        "utsgst_tax": null
+      }
+    ],
+    "metadata": {
+      "classification_confidence": 0.95,
+      "doc_type": "invoice",
+      "page_count": 1,
+      "source_filename": "tmpwzdpypv9.pdf"
+    },
+    "mode_of_payment": "Prepaid balance",
+    "order_date": null,
+    "order_number": null,
+    "place_of_delivery": null,
+    "place_of_supply": "Karnataka",
+    "purchase_order": {
+      "delivery_date": null,
+      "purchaseorder_number": null
+    },
+    "seller": {
+      "address": "DLF Atrna Block N, Jacaranda Marg, DLF City Phase II, Gurugram – 122002 Haryana, India",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "India",
+      "gst": "06AABCF5150G1ZZ",
+      "name": "Facebook India Online Services Pvt. Ltd.",
+      "pan": "AABCF5150G",
+      "pincode": "122002",
+      "state": "Haryana"
+    },
+    "transaction_id": "ADS477-105816302"
+  }
+}

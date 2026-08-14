@@ -1,0 +1,270 @@
+{
+  "doc_type": "invoice",
+  "result": {
+    "adjustment": 0,
+    "bill_discount": "0.00",
+    "buyer": {
+      "address": "DLF City Phase II, Gurugram – 122002 Haryana, India",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "billing_address": "DLF City Phase II, Gurugram – 122002 Haryana, India",
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "India",
+      "gst": "06AABCF5150G1ZZ",
+      "name": "The Pet Project",
+      "pan": "AABCF5150G",
+      "pincode": "122002",
+      "shipping_address": "DLF City Phase II, Gurugram – 122002 Haryana, India",
+      "state": "Haryana"
+    },
+    "date_time": "05/04/2026",
+    "invoice_date": "05/04/2026",
+    "invoice_id": "26354332204252254-26354332254252249",
+    "invoice_number": "26354332204252254-26354332254252249",
+    "invoice_value": 14986,
+    "line_items": [
+      {
+        "cgst_tax": null,
+        "description": "HM_Sales_Prospecting_Open_WA_22Jan26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 314.43,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 1746.81,
+        "qty": 20769,
+        "sgst_tax": null,
+        "sl.no": "1",
+        "total_amount": 2061.24,
+        "unit_price": 0.07,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "HM_TPP_Retargeting_22Jan26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 165.25,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 918.07,
+        "qty": 8484,
+        "sgst_tax": null,
+        "sl.no": "2",
+        "total_amount": 1083.32,
+        "unit_price": 0.11,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "Post: \"Your bank account said \"take it easy\"... your pet...\"",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 71.61,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 397.85,
+        "qty": 39435,
+        "sgst_tax": null,
+        "sl.no": "3",
+        "total_amount": 469.46,
+        "unit_price": 0.01,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "Post: \"Robots can try... but let's see them handle a...\"",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 73.72,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 409.56,
+        "qty": 68667,
+        "sgst_tax": null,
+        "sl.no": "4",
+        "total_amount": 483.28,
+        "unit_price": 0.01,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "HM_TPP_WA_Spa_2April26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 298.31,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 1657.29,
+        "qty": 16748,
+        "sgst_tax": null,
+        "sl.no": "5",
+        "total_amount": 1955.6,
+        "unit_price": 0.1,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "HM_TPP_Sales_Remarketing_22jan26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 155.49,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 863.81,
+        "qty": 5266,
+        "sgst_tax": null,
+        "sl.no": "6",
+        "total_amount": 1019.3,
+        "unit_price": 0.16,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "HM_TPP_Sales_Remarketing_22jan26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 22.62,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 125.69,
+        "qty": 148,
+        "sgst_tax": null,
+        "sl.no": "7",
+        "total_amount": 148.31,
+        "unit_price": 0.85,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "HM_Sales_Prospecting_Lookalike_Dog_22Jan26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 371.38,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 2063.2,
+        "qty": 22000,
+        "sgst_tax": null,
+        "sl.no": "8",
+        "total_amount": 2434.58,
+        "unit_price": 0.1,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "HM_TPP_Sales_Tailsale_Open_5Mar26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 485.03,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 2694.59,
+        "qty": 30576,
+        "sgst_tax": null,
+        "sl.no": "9",
+        "total_amount": 3179.62,
+        "unit_price": 0.1,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "HM_TPP_Sales_Tailsale_Open_5Mar26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 59.48,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 330.47,
+        "qty": 466,
+        "sgst_tax": null,
+        "sl.no": "10",
+        "total_amount": 389.95,
+        "unit_price": 0.7,
+        "utsgst_tax": null
+      },
+      {
+        "cgst_tax": null,
+        "description": "HM_Sales_Prospecting_Lookalike_Cat_22Jan26",
+        "hsn": "",
+        "igst_tax": {
+          "tax_amount": 268.76,
+          "tax_rate": 18,
+          "tax_type": "IGST"
+        },
+        "line_item_discount": "0",
+        "net_amount": 1493.11,
+        "qty": 15402,
+        "sgst_tax": null,
+        "sl.no": "11",
+        "total_amount": 1761.87,
+        "unit_price": 0.1,
+        "utsgst_tax": null
+      }
+    ],
+    "metadata": {
+      "classification_confidence": 0.95,
+      "doc_type": "invoice",
+      "page_count": 2,
+      "source_filename": "tmp6bdr07z7.pdf"
+    },
+    "mode_of_payment": "Visa",
+    "order_date": null,
+    "order_number": null,
+    "place_of_delivery": "Haryana",
+    "place_of_supply": "Karnataka",
+    "purchase_order": {
+      "delivery_date": null,
+      "purchaseorder_number": null
+    },
+    "seller": {
+      "address": "479, DogMyCats - The Pet Project, 2nd Main Hoysalanagar, Indiranagar 2nd Stage, Bangalore 560038, KA, India",
+      "bank_details": {
+        "account_name": null,
+        "account_number": null,
+        "bank_name": null,
+        "branch": null,
+        "ifsc": null
+      },
+      "contact_details": {
+        "email": null,
+        "phone": null
+      },
+      "country": "India",
+      "gst": "29AACCL9011F1ZM",
+      "name": "LASKA PETCARE SERVICES PRIVATE LIMITED",
+      "pan": "AACCL9011F",
+      "pincode": "560038",
+      "state": "Karnataka"
+    },
+    "transaction_id": "26354332204252254-26354332254252249"
+  }
+}

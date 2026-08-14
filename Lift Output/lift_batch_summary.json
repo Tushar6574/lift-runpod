@@ -1,0 +1,61 @@
+[
+  {
+    "file": "13042025-Mars_PD119.pdf",
+    "size_mb": 0.6217327117919922,
+    "status": "FAILED",
+    "delay_s": 162.974,
+    "exec_s": 190.729,
+    "total_s": 359.80899596214294,
+    "summary": {},
+    "output_file": "C:\\Users\\tusha\\SLM\\invoice-ocr-pipeline\\output\\lift_batch_13042025-Mars_PD119.json"
+  },
+  {
+    "file": "16012026_GNV_7677.pdf",
+    "size_mb": 0.7716131210327148,
+    "status": "COMPLETED",
+    "delay_s": 0.104,
+    "exec_s": 35.776,
+    "total_s": 39.50629782676697,
+    "summary": {
+      "amount_in_words": "Indian Rupee Eight Thousand Four Hundred Sixty-Nine Only",
+      "invoice_date": "07/01/2026",
+      "invoice_number": "N25263584",
+      "place_of_supply": "Karnataka (29)",
+      "seller_address": "C-201 Ground Floor Sector 63 Noida Uttar Pradesh 201301 India",
+      "seller_gstin": "09AAFCG3865K1Z5",
+      "seller_name": "GNV COMMODITIES PRIVATE LIMITED",
+      "buyer_address": "Ground Floor, NO 30/4, pride Quadra above Viva Showroom Hebbal Hebbal Kempapura Bengaluru 560024 Karnataka India",
+      "buyer_gstin": "29AAACCL9011F1ZM",
+      "buyer_name": "LASKA PETCARE SERVICES PRIVATE LIMITED",
+      "buyer_state_code": "29",
+      "cgst": null,
+      "igst": [
+        {
+          "amount": 1291.92,
+          "rate": 18
+        }
+      ],
+      "sgst": null,
+      "total_taxable_value": 7177.31,
+      "grand_total": 8469,
+      "round_off": -0.23,
+      "total_before_tax": 7177.31,
+      "total_tax_amount": 1291.92,
+      "account_number": "50200058621765",
+      "bank_name": "HDFC Bank",
+      "branch": null,
+      "ifsc_code": "HDFC0000728"
+    },
+    "output_file": "C:\\Users\\tusha\\SLM\\invoice-ocr-pipeline\\output\\lift_batch_16012026_GNV_7677.json"
+  },
+  {
+    "file": "KA-2627-6648.pdf",
+    "size_mb": 0.15822982788085938,
+    "status": "FAILED",
+    "delay_s": 0.104,
+    "exec_s": 37.039,
+    "total_s": 38.745564460754395,
+    "summary": {},
+    "output_file": "C:\\Users\\tusha\\SLM\\invoice-ocr-pipeline\\output\\lift_batch_KA-2627-6648.json"
+  }
+]
